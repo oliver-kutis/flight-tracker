@@ -1,9 +1,9 @@
 {
  "schema_version": "1.0.0",
- "run_id": "2026-12-08-f719bb",
- "date": "2026-12-08",
- "started_at_utc": "2026-12-08T19:10:29Z",
- "finished_at_utc": "2026-12-08T20:25:35Z",
+ "run_id": "2026-12-09-b1094c",
+ "date": "2026-12-09",
+ "started_at_utc": "2026-12-09T21:53:19Z",
+ "finished_at_utc": "2026-12-09T23:01:50Z",
  "stages_run": [
   "canary",
   "A",
@@ -13,24 +13,24 @@
  ],
  "dry_run": false,
  "plan": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "budget": 950,
   "date_pairs": 67,
   "longest_pairs": 13,
   "stage_a_full": {
    "A:tier1": 402,
-   "A:tier2": 138,
-   "A:sfo_sjc_oak": 63,
+   "A:tier2": 132,
+   "A:sfo_sjc_oak": 54,
    "A:tier3": 104
   },
   "stage_a_after_shedding": {
    "A:tier1": 402,
-   "A:tier2": 138,
-   "A:sfo_sjc_oak": 63,
-   "A:tier3": 35
+   "A:tier2": 132,
+   "A:sfo_sjc_oak": 54,
+   "A:tier3": 50
   },
   "shed": {
-   "tier3": 69
+   "tier3": 54
   },
   "already_done_today": 0,
   "reserved_dynamic": {
@@ -50,11 +50,11 @@
  },
  "requests": {
   "free_budget": 950,
-  "free_used": 679,
+  "free_used": 669,
   "by_source_and_stage": {
    "fast_flights": {
     "canary": 1,
-    "A": 670
+    "A": 660
    },
    "fast_flights_fork": {
     "canary": 1,
@@ -70,7 +70,7 @@
   "outcomes_by_source": {
    "fast_flights": {
     "empty": 639,
-    "error": 32
+    "error": 22
    },
    "fast_flights_fork": {
     "error": 8
@@ -87,7 +87,7 @@
   "planned": 638,
   "succeeded": 631,
   "success_rate": 0.989,
-  "runtime_min": 75.1,
+  "runtime_min": 68.5,
   "runtime_limit_hit": false,
   "skipped": {}
  },
@@ -102,7 +102,7 @@
   "serpapi"
  ],
  "degraded": {
-  "fast_flights": "canary failed on fast_flights (fast_flights_fork: error JSONDecodeError: Extra data: line 1 column 233 (char 232) @ decode:341 <- loads:346 <- page_payload:45)",
+  "fast_flights": "canary failed on fast_flights (fast_flights_fork: error JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45)",
   "fast_flights_fork": "circuit breaker open after 8 failures"
  },
  "circuit_breakers_open": [
@@ -184,7 +184,7 @@
    "used": {
     "hourly_cap": 0,
     "daily_cap": 3,
-    "monthly_cap": 111
+    "monthly_cap": 114
    },
    "caps": {
     "monthly_cap": 200
@@ -194,7 +194,7 @@
    "used": {
     "hourly_cap": 0,
     "daily_cap": 1,
-    "monthly_cap": 7
+    "monthly_cap": 8
    },
    "caps": {
     "daily_cap": 8,
@@ -205,9 +205,9 @@
  },
  "fx": {
   "source": "cnb",
-  "fx_date": "2026-12-08",
-  "eur_czk": 24.485,
-  "usd_czk": 22.577,
+  "fx_date": "2026-12-09",
+  "eur_czk": 24.45,
+  "usd_czk": 22.46,
   "error": null
  },
  "errors": [
@@ -229,7 +229,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "1bf6d68f1350e834",
@@ -249,7 +249,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 232 (char 231) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "08e44e306045e26d",
@@ -259,7 +259,7 @@
    "dates": "2026-11-26/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 236 (char 235) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 233 (char 232) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "bd92294e10e1210e",
@@ -269,7 +269,7 @@
    "dates": "2026-11-26/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "6be9a8b7954da8dc",
@@ -279,7 +279,7 @@
    "dates": "2026-11-26/2026-12-14",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 233 (char 232) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 236 (char 235) @ decode:341 <- loads:346 <- page_payload:45"
   }
  ],
  "errors_total": 7,
