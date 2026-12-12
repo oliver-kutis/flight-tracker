@@ -1,9 +1,9 @@
 {
  "schema_version": "1.0.0",
- "run_id": "2026-12-10-f0d87f",
- "date": "2026-12-10",
- "started_at_utc": "2026-12-10T23:38:43Z",
- "finished_at_utc": "2026-12-11T02:36:46Z",
+ "run_id": "2026-12-11-5360c8",
+ "date": "2026-12-11",
+ "started_at_utc": "2026-12-11T23:59:12Z",
+ "finished_at_utc": "2026-12-12T02:32:10Z",
  "stages_run": [
   "canary",
   "A",
@@ -13,24 +13,24 @@
  ],
  "dry_run": false,
  "plan": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "budget": 950,
   "date_pairs": 67,
   "longest_pairs": 13,
   "stage_a_full": {
    "A:tier1": 402,
-   "A:tier2": 132,
-   "A:sfo_sjc_oak": 63,
+   "A:tier2": 138,
+   "A:sfo_sjc_oak": 54,
    "A:tier3": 104
   },
   "stage_a_after_shedding": {
    "A:tier1": 402,
-   "A:tier2": 132,
-   "A:sfo_sjc_oak": 63,
-   "A:tier3": 41
+   "A:tier2": 138,
+   "A:sfo_sjc_oak": 54,
+   "A:tier3": 44
   },
   "shed": {
-   "tier3": 63
+   "tier3": 60
   },
   "already_done_today": 0,
   "reserved_dynamic": {
@@ -50,52 +50,55 @@
  },
  "requests": {
   "free_budget": 950,
-  "free_used": 695,
+  "free_used": 488,
   "by_source_and_stage": {
    "fast_flights": {
     "canary": 1,
-    "A": 686
+    "A": 479
    },
    "fast_flights_fork": {
     "canary": 1,
     "A": 7
    },
    "searchapi": {
-    "canary": 3
+    "canary": 3,
+    "A": 21
    },
    "serpapi": {
-    "canary": 1
+    "canary": 1,
+    "A": 7
    }
   },
   "outcomes_by_source": {
    "fast_flights": {
-    "empty": 506,
-    "error": 181
+    "empty": 359,
+    "error": 121
    },
    "fast_flights_fork": {
     "error": 8
    },
    "searchapi": {
-    "error": 3
+    "error": 24
    },
    "serpapi": {
-    "error": 1
+    "error": 8
    }
   }
  },
  "queries": {
-  "planned": 513,
-  "succeeded": 498,
-  "success_rate": 0.971,
-  "runtime_min": 178.1,
+  "planned": 372,
+  "succeeded": 351,
+  "success_rate": 0.944,
+  "runtime_min": 153.0,
   "runtime_limit_hit": false,
   "skipped": {
-   "no source available (circuit breaker open)": 125
+   "no source available (circuit breaker open)": 266
   }
  },
  "sources_used_for_results": {
   "fast_flights_fork": 7,
-  "fast_flights": 506
+  "fast_flights": 359,
+  "searchapi": 6
  },
  "source_chain": [
   "fast_flights",
@@ -105,11 +108,15 @@
  ],
  "degraded": {
   "fast_flights": "circuit breaker open after 8 failures",
-  "fast_flights_fork": "circuit breaker open after 8 failures"
+  "fast_flights_fork": "circuit breaker open after 8 failures",
+  "searchapi": "circuit breaker open after 8 failures",
+  "serpapi": "circuit breaker open after 8 failures"
  },
  "circuit_breakers_open": [
   "fast_flights",
-  "fast_flights_fork"
+  "fast_flights_fork",
+  "searchapi",
+  "serpapi"
  ],
  "capability_report": {
   "fast_flights": {
@@ -185,9 +192,9 @@
  "quotas": {
   "searchapi": {
    "used": {
-    "hourly_cap": 0,
-    "daily_cap": 0,
-    "monthly_cap": 117
+    "hourly_cap": 21,
+    "daily_cap": 23,
+    "monthly_cap": 141
    },
    "caps": {
     "monthly_cap": 200
@@ -195,9 +202,9 @@
   },
   "serpapi": {
    "used": {
-    "hourly_cap": 0,
-    "daily_cap": 0,
-    "monthly_cap": 9
+    "hourly_cap": 7,
+    "daily_cap": 8,
+    "monthly_cap": 17
    },
    "caps": {
     "daily_cap": 8,
@@ -207,11 +214,11 @@
   }
  },
  "fx": {
-  "source": "cnb",
+  "source": "stored",
   "fx_date": "2026-12-10",
   "eur_czk": 24.47,
   "usd_czk": 22.546,
-  "error": null
+  "error": "ConnectTimeout: HTTPSConnectionPool(host='www.cnb.cz', port=443): Max retries exceeded with url: /en/financial-markets/foreign-exchange-market/central-bank-exchange-rate-fixing/central-bank-exchange-r"
  },
  "errors": [
   {
@@ -222,7 +229,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "d9436ff6e61173ed",
@@ -232,7 +239,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "1bf6d68f1350e834",
@@ -252,7 +259,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 236 (char 235) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "08e44e306045e26d",
@@ -262,7 +269,7 @@
    "dates": "2026-11-26/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "JSONDecodeError: Extra data: line 1 column 233 (char 232) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "bd92294e10e1210e",
@@ -272,7 +279,7 @@
    "dates": "2026-11-26/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
+   "error": "JSONDecodeError: Extra data: line 1 column 233 (char 232) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
    "task": "6be9a8b7954da8dc",
@@ -285,87 +292,147 @@
    "error": "JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
   },
   {
-   "task": "9a4432fdff328cb3",
-   "stage": "A",
-   "group": "tier1",
-   "route": "WAW-LAX/LAX-WAW",
-   "dates": "2026-12-06/2026-12-19",
-   "source": "fast_flights",
-   "status": "error",
-   "error": "no ds:1 data in page (layout changed or blocked)"
-  },
-  {
-   "task": "cd12d365e6769631",
+   "task": "16e73857acc80abb",
    "stage": "A",
    "group": "tier1",
    "route": "MUC-LAX/LAX-MUC",
-   "dates": "2026-12-07/2026-12-19",
+   "dates": "2026-12-02/2026-12-19",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   },
   {
-   "task": "38f05e9c2ed55dc9",
+   "task": "02301bc072467e31",
    "stage": "A",
    "group": "tier1",
-   "route": "VIE-SAN/SAN-VIE",
-   "dates": "2026-11-25/2026-12-07",
+   "route": "WAW-LAX/LAX-WAW",
+   "dates": "2026-11-27/2026-12-09",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   },
   {
-   "task": "dfb7c2917eea3fa7",
+   "task": "3ec9736f130b4043",
    "stage": "A",
    "group": "tier1",
-   "route": "VIE-LAX/LAX-VIE",
-   "dates": "2026-11-25/2026-12-09",
+   "route": "MUC-LAX/LAX-MUC",
+   "dates": "2026-11-27/2026-12-12",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   },
   {
-   "task": "b0d09224ecd82f94",
-   "stage": "A",
-   "group": "tier1",
-   "route": "VIE-LAX/LAX-VIE",
-   "dates": "2026-11-26/2026-12-08",
-   "source": "fast_flights",
-   "status": "error",
-   "error": "no ds:1 data in page (layout changed or blocked)"
-  },
-  {
-   "task": "d99fc70d8bcec046",
-   "stage": "A",
-   "group": "tier1",
-   "route": "VIE-SAN/SAN-VIE",
-   "dates": "2026-11-29/2026-12-15",
-   "source": "fast_flights",
-   "status": "error",
-   "error": "no ds:1 data in page (layout changed or blocked)"
-  },
-  {
-   "task": "2fa371f1a2513f48",
+   "task": "83e2cc1bab694225",
    "stage": "A",
    "group": "tier1",
    "route": "VIE-LAX/LAX-VIE",
+   "dates": "2026-11-28/2026-12-12",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "f6d2d79bb0156708",
+   "stage": "A",
+   "group": "tier1",
+   "route": "WAW-SAN/SAN-WAW",
+   "dates": "2026-11-29/2026-12-14",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "971264cb47b63b71",
+   "stage": "A",
+   "group": "tier1",
+   "route": "WAW-LAX/LAX-WAW",
    "dates": "2026-11-30/2026-12-14",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   },
   {
-   "task": "52d7bb1b4a704c39",
+   "task": "69f455a903d2d476",
    "stage": "A",
-   "group": "tier2",
-   "route": "BUD-SAN/SAN-BUD",
-   "dates": "2026-12-02/2026-12-18",
+   "group": "tier1",
+   "route": "VIE-LAX/LAX-VIE",
+   "dates": "2026-12-02/2026-12-14",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "f2a21da31bfd313b",
+   "stage": "A",
+   "group": "tier1",
+   "route": "WAW-LAX/LAX-WAW",
+   "dates": "2026-12-04/2026-12-18",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "e911d49f85776bad",
+   "stage": "A",
+   "group": "tier1",
+   "route": "MUC-SAN/SAN-MUC",
+   "dates": "2026-12-04/2026-12-16",
+   "source": "searchapi",
+   "status": "error",
+   "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+  },
+  {
+   "task": "2703c18cfd5bf811",
+   "stage": "A",
+   "group": "tier1",
+   "route": "MUC-LAX/LAX-MUC",
+   "dates": "2026-12-04/2026-12-16",
+   "source": "searchapi",
+   "status": "error",
+   "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+  },
+  {
+   "task": "3587e1ce7c99bf0d",
+   "stage": "A",
+   "group": "tier1",
+   "route": "VIE-SAN/SAN-VIE",
+   "dates": "2026-12-04/2026-12-16",
+   "source": "searchapi",
+   "status": "error",
+   "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+  },
+  {
+   "task": "2fa8e92107ea2260",
+   "stage": "A",
+   "group": "tier1",
+   "route": "VIE-LAX/LAX-VIE",
+   "dates": "2026-12-04/2026-12-16",
+   "source": "searchapi",
+   "status": "error",
+   "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+  },
+  {
+   "task": "d769cb73b381c371",
+   "stage": "A",
+   "group": "tier1",
+   "route": "WAW-SAN/SAN-WAW",
+   "dates": "2026-12-05/2026-12-16",
+   "source": "searchapi",
+   "status": "error",
+   "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+  },
+  {
+   "task": "4963dc3a8dc1a095",
+   "stage": "A",
+   "group": "tier1",
+   "route": "WAW-LAX/LAX-WAW",
+   "dates": "2026-12-05/2026-12-16",
+   "source": "searchapi",
+   "status": "error",
+   "error": "You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
   }
  ],
- "errors_total": 15,
+ "errors_total": 21,
  "issues": {
   "issue": "ok"
  },
