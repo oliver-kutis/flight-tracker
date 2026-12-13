@@ -1,545 +1,614 @@
-2026-12-11 23:59:12,496 INFO capability report: {"fast_flights": {"available": true, "reason": "", "checked_bags": true, "carry_on_bags": true, "exclude_basic_economy": true, "hide_separate_and_self_transfer": true, "currency": true, "max_stops": true, "max_duration_minutes": true, "min_layover_minutes": true, "max_layover_minutes": true, "multi_city": true, "return_options": "via tracker tfs extension (FlightData field 4); not native", "date_grid": false, "version": "3.1.0", "eu_consent_cookie": false, "streams_full_results": false, "parser": "tracker parse_payload (both buckets, flight numbers)"}, "fast_flights_fork": {"available": true, "reason": "", "checked_bags": true, "carry_on_bags": true, "exclude_basic_economy": true, "hide_separate_and_self_transfer": true, "currency": true, "max_stops": true, "max_duration_minutes": true, "min_layover_minutes": true, "max_layover_minutes": true, "multi_city": true, "return_options": "via tracker tfs extension (FlightData field 4); not native", "date_grid": false, "version": "fork@d162089", "eu_consent_cookie": true, "streams_full_results": true, "parser": "tracker parse_payload"}, "searchapi": {"available": true, "reason": "", "checked_bags": "accepted but no price effect observed", "carry_on_bags": true, "exclude_basic_economy": false, "hide_separate_and_self_transfer": false, "currency": true, "max_stops": true, "max_duration_minutes": false, "multi_city": true, "return_options": "departure_token", "date_grid": false}, "serpapi": {"available": true, "reason": "", "checked_bags": false, "carry_on_bags": true, "exclude_basic_economy": true, "hide_separate_and_self_transfer": false, "currency": true, "max_stops": true, "max_duration_minutes": true, "multi_city": true, "return_options": "departure_token", "date_grid": false}}
-2026-12-11 23:59:12,496 INFO plan: {"date": "2026-12-11", "budget": 950, "date_pairs": 67, "longest_pairs": 13, "stage_a_full": {"A:tier1": 402, "A:tier2": 138, "A:sfo_sjc_oak": 54, "A:tier3": 104}, "stage_a_after_shedding": {"A:tier1": 402, "A:tier2": 138, "A:sfo_sjc_oak": 54, "A:tier3": 44}, "shed": {"tier3": 60}, "already_done_today": 0, "reserved_dynamic": {"canary": 2, "return_options": 40, "exclude_basic": 40, "stage_b_openjaw": 200, "separate_probe": 30}, "stages": ["canary", "A", "B", "C", "D"]}
-2026-12-11 23:59:48,885 INFO canary canary MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-11 23:59:54,319 INFO canary canary MUC-SAN 2026-12-01: fast_flights_fork error (0 offers); trying next source
-2026-12-11 23:59:54,516 WARNING searchapi 5a31f5bcb87a7539 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 00:00:27,170 WARNING searchapi 5a31f5bcb87a7539 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 00:01:27,364 WARNING searchapi 5a31f5bcb87a7539 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 00:03:27,364 INFO canary canary MUC-SAN 2026-12-01: searchapi error (0 offers); trying next source
-2026-12-12 00:03:27,479 INFO canary canary MUC-SAN 2026-12-01: serpapi error (0 offers)
-2026-12-12 00:03:34,526 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:03:38,103 INFO A tier1 MUC-SAN 2026-11-25: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:03:42,868 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:03:48,820 INFO A tier1 MUC-LAX 2026-11-25: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:03:54,785 WARNING fast_flights 1bf6d68f1350e834 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:04:30,144 WARNING fast_flights 1bf6d68f1350e834 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:05:35,020 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:05:38,798 INFO A tier1 VIE-SAN 2026-11-25: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:05:43,289 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:05:48,832 INFO A tier1 VIE-LAX 2026-11-25: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:05:54,918 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:05:58,998 INFO A tier1 WAW-SAN 2026-11-26: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:06:04,384 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:06:09,641 INFO A tier1 WAW-LAX 2026-11-26: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:06:14,547 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:06:18,186 ERROR circuit breaker open for fast_flights_fork
-2026-12-12 00:06:18,187 INFO A tier1 MUC-SAN 2026-11-26: fast_flights_fork error (0 offers); trying next source
-2026-12-12 00:06:23,878 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:06:27,566 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:06:32,037 WARNING fast_flights ae42cc7e5e6f3ed1 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:07:06,963 WARNING fast_flights ae42cc7e5e6f3ed1 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:08:12,853 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:16,434 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:20,765 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:25,008 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:29,135 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:35,014 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:39,728 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:43,762 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:49,864 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:08:54,877 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:09:00,405 WARNING fast_flights 5ee4a1f666a57a7d attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:09:35,801 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:09:41,563 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:09:45,002 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:09:50,430 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 00:09:54,623 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 00:09:58,484 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 00:10:03,504 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 00:10:08,769 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 00:10:14,952 WARNING fast_flights 8236beb3bf37e4dc attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:10:50,475 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 00:10:54,292 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 00:10:58,040 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 00:11:02,924 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 00:11:08,204 WARNING fast_flights 080bb9f680ee1e35 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:11:42,477 WARNING fast_flights 080bb9f680ee1e35 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:12:46,218 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 00:12:52,348 WARNING fast_flights e761e8f0fc0ecd8f attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:13:27,179 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 00:13:30,719 WARNING fast_flights 99defe4f06e948c7 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:14:06,336 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 00:14:12,308 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 00:14:16,402 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 00:14:22,212 WARNING fast_flights fb9521af54ca7953 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:14:56,214 WARNING fast_flights fb9521af54ca7953 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:16:02,447 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 00:16:06,657 WARNING fast_flights 18ff3031931e4aa6 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:16:41,155 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 00:16:45,177 WARNING fast_flights b35913c9c50ade9e attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:17:18,584 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 00:17:23,400 WARNING fast_flights 6d0f45e1933fb178 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:17:57,957 WARNING fast_flights 6d0f45e1933fb178 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:19:03,685 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 00:19:08,749 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 00:19:13,881 WARNING fast_flights 5c92fdaa0ef7a056 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:19:48,904 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 00:19:54,494 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 00:20:00,270 WARNING fast_flights 16e73857acc80abb attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:20:35,610 WARNING fast_flights 16e73857acc80abb attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:21:39,336 WARNING fast_flights 16e73857acc80abb attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:23:39,337 INFO A tier1 MUC-LAX 2026-12-02: fast_flights error (0 offers); trying next source
-2026-12-12 00:23:44,851 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 00:23:51,103 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 00:23:55,600 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 00:24:01,044 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 00:24:06,180 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 00:24:12,164 WARNING fast_flights eaa82aa32481628b attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:24:46,382 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 00:24:52,599 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 00:24:58,267 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 00:25:01,717 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 00:25:06,013 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 00:25:09,547 INFO A tier1 MUC-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 00:25:13,372 INFO A tier1 MUC-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 00:25:16,965 INFO A tier1 VIE-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 00:25:20,626 WARNING fast_flights 7278a1ecefa330e2 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:25:55,327 WARNING fast_flights 7278a1ecefa330e2 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:27:00,863 INFO A tier1 VIE-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 00:27:05,262 INFO A tier1 WAW-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
-2026-12-12 00:27:09,335 WARNING fast_flights d6df4e35633dfeac attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:27:44,761 INFO A tier1 WAW-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
-2026-12-12 00:27:49,219 INFO A tier1 MUC-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
-2026-12-12 00:27:54,428 INFO A tier1 MUC-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
-2026-12-12 00:27:57,668 INFO A tier1 VIE-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
-2026-12-12 00:28:03,396 INFO A tier1 VIE-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
-2026-12-12 00:28:09,505 WARNING fast_flights 2016ef6dc42f5071 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:28:45,715 INFO A tier1 WAW-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
-2026-12-12 00:28:49,846 INFO A tier1 WAW-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
-2026-12-12 00:28:54,447 INFO A tier1 MUC-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
-2026-12-12 00:28:57,908 INFO A tier1 MUC-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
-2026-12-12 00:29:02,984 WARNING fast_flights 0c7c07cab54b9ff5 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:29:38,904 INFO A tier1 VIE-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
-2026-12-12 00:29:44,022 INFO A tier1 VIE-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
-2026-12-12 00:29:48,384 INFO A tier1 WAW-SAN 2026-12-07: fast_flights empty (0 offers); trying next source
-2026-12-12 00:29:54,473 INFO A tier1 WAW-LAX 2026-12-07: fast_flights empty (0 offers); trying next source
-2026-12-12 00:29:58,249 INFO A tier1 MUC-SAN 2026-12-07: fast_flights empty (0 offers); trying next source
-2026-12-12 00:30:01,554 INFO A tier1 MUC-LAX 2026-12-07: fast_flights empty (0 offers); trying next source
-2026-12-12 00:30:06,164 INFO A tier1 VIE-SAN 2026-12-07: fast_flights empty (0 offers); trying next source
-2026-12-12 00:30:11,967 WARNING fast_flights 98137f7475d70df4 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:30:46,657 INFO A tier1 VIE-LAX 2026-12-07: fast_flights empty (0 offers); trying next source
-2026-12-12 00:30:51,322 INFO A tier1 WAW-SAN 2026-12-08: fast_flights empty (0 offers); trying next source
-2026-12-12 00:30:57,373 INFO A tier1 WAW-LAX 2026-12-08: fast_flights empty (0 offers); trying next source
-2026-12-12 00:31:01,179 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:31:06,933 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:31:12,563 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:31:18,495 WARNING fast_flights 7fc5f73316aeb1ad attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:31:54,292 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:31:57,661 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:32:01,777 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:32:07,182 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:32:11,265 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:32:16,720 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:32:21,805 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:32:25,790 WARNING fast_flights ee033cfb474f39bc attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:32:59,597 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:33:05,145 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:33:10,245 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:33:14,640 WARNING fast_flights 4163cda4352844f1 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:33:48,532 WARNING fast_flights 4163cda4352844f1 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:34:52,914 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:34:56,853 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:35:00,742 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:35:05,576 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:35:09,686 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:35:15,232 WARNING fast_flights 937e7c5eb799ea77 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:35:50,593 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:35:54,212 WARNING fast_flights 53c5a13a93a9ede5 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:36:28,038 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:36:31,925 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:36:36,731 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:36:41,795 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:36:47,161 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:36:52,180 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:36:55,906 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:37:01,800 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:37:05,157 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:37:08,561 WARNING fast_flights 9b1d456c5efdd1d6 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:37:44,169 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:37:48,165 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:37:53,907 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:37:57,839 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:38:02,621 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:38:07,317 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
-2026-12-12 00:38:12,990 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:38:16,390 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:38:19,857 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:38:24,954 WARNING fast_flights 95de0346f07563bd attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:38:59,303 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:39:04,738 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:39:10,040 WARNING fast_flights b0d09224ecd82f94 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:39:46,048 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:39:51,360 WARNING fast_flights 4d384a3f6c2d7483 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:40:26,387 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:40:30,685 WARNING fast_flights 4683788ea34dfcb3 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:41:06,657 WARNING fast_flights 4683788ea34dfcb3 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:42:11,461 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:42:17,736 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:42:23,686 WARNING fast_flights cf6f265b935efe9a attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:42:58,165 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:43:03,698 WARNING fast_flights ce3db38416526186 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:43:37,897 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:43:43,652 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:43:49,769 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:43:55,359 WARNING fast_flights 02301bc072467e31 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:44:30,467 WARNING fast_flights 02301bc072467e31 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:45:36,165 WARNING fast_flights 02301bc072467e31 attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:47:36,166 INFO A tier1 WAW-LAX 2026-11-27: fast_flights error (0 offers); trying next source
-2026-12-12 00:47:40,372 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:47:44,201 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:47:50,437 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:47:54,748 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:47:58,958 WARNING fast_flights 0ba69f88a7d8192c attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:48:33,152 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:48:39,370 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:48:45,255 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:48:50,870 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:48:57,068 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:02,838 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:06,376 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:10,902 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:14,894 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:18,547 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:22,706 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:27,104 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:30,433 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:49:36,317 WARNING fast_flights 04782a1ef52f508a attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:50:12,399 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:50:17,981 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:50:22,960 WARNING fast_flights 687d30bd564c4814 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:50:56,759 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:01,806 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:07,943 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:12,017 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:15,992 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:20,442 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:24,635 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:30,287 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:51:34,308 WARNING fast_flights 152b4eb9c3ef19fb attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:52:08,237 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:13,622 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:19,327 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:23,918 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:28,422 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:31,965 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:36,332 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:41,347 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:45,836 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:52:50,299 WARNING fast_flights 8f13af030e5ff824 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:53:23,875 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:53:28,818 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:53:33,382 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:53:38,052 WARNING fast_flights 3340e19be33b7293 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:54:11,677 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:54:16,724 WARNING fast_flights 85a3772ec172e035 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:54:52,975 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:54:57,892 WARNING fast_flights 2cfc0e4022d4b290 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:55:33,437 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 00:55:36,652 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:55:39,919 WARNING fast_flights 3ec9736f130b4043 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:56:14,772 WARNING fast_flights 3ec9736f130b4043 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:57:19,401 WARNING fast_flights 3ec9736f130b4043 attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 00:59:19,401 INFO A tier1 MUC-LAX 2026-11-27: fast_flights error (0 offers); trying next source
-2026-12-12 00:59:23,905 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:59:28,249 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 00:59:32,803 WARNING fast_flights a644114757782635 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:00:06,646 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:00:10,208 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:00:16,431 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:00:22,450 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:00:27,441 WARNING fast_flights 4b61351b98dd49c7 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:01:02,452 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:06,812 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:11,526 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:17,082 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:20,850 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:24,484 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:27,865 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:32,003 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:37,186 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:43,524 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:01:47,595 WARNING fast_flights 647b13ed08ce84ff attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:02:21,837 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:02:27,100 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:02:31,794 WARNING fast_flights 96d46662a7093ea3 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:03:07,504 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:03:11,245 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:03:14,872 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:03:20,353 WARNING fast_flights 35d993de5d5ca32c attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:03:53,622 WARNING fast_flights 35d993de5d5ca32c attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:04:58,448 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:05:02,049 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:05:07,023 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:05:10,937 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:05:15,636 WARNING fast_flights 5da7f25d99ac48d9 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:05:51,097 WARNING fast_flights 5da7f25d99ac48d9 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:06:56,008 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:07:00,500 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:07:05,099 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:07:08,693 WARNING fast_flights a4f38f2988dfc8e4 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:07:43,026 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:07:48,346 WARNING fast_flights 63ef5c71e80d15d0 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:08:22,979 WARNING fast_flights 63ef5c71e80d15d0 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:09:27,770 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:09:31,685 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:09:35,005 WARNING fast_flights 83e2cc1bab694225 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:10:09,764 WARNING fast_flights 83e2cc1bab694225 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:11:13,221 WARNING fast_flights 83e2cc1bab694225 attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:13:13,221 INFO A tier1 VIE-LAX 2026-11-28: fast_flights error (0 offers); trying next source
-2026-12-12 01:13:18,675 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:13:22,080 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:13:27,187 WARNING fast_flights a15afce6d69198b5 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:14:02,047 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:14:08,159 WARNING fast_flights 5a6099da700a11c1 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:14:43,181 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:14:46,806 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:14:52,224 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:14:57,534 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:15:00,905 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:15:06,532 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:15:10,541 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:15:14,208 WARNING fast_flights 7f37c6070e1c71d7 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:15:49,558 WARNING fast_flights 7f37c6070e1c71d7 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:16:54,791 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:16:58,537 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:17:02,212 WARNING fast_flights f6d2d79bb0156708 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:17:36,317 WARNING fast_flights f6d2d79bb0156708 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:18:41,606 WARNING fast_flights f6d2d79bb0156708 attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:20:41,606 INFO A tier1 WAW-SAN 2026-11-29: fast_flights error (0 offers); trying next source
-2026-12-12 01:20:47,469 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:20:52,396 WARNING fast_flights 1fe303074d125f2f attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:21:28,225 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:32,149 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:35,504 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:41,279 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:45,202 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:49,782 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:54,730 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:21:59,528 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:22:03,779 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:22:08,459 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:22:13,508 WARNING fast_flights eeaa42b2715bbf6c attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:22:47,712 WARNING fast_flights eeaa42b2715bbf6c attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:23:52,336 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:23:57,855 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:03,691 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:09,270 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:14,728 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:21,047 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:24,516 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:29,891 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:33,674 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:24:39,396 WARNING fast_flights a7a16ff03c8f9d37 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:25:15,284 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:25:19,798 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:25:25,006 WARNING fast_flights e79cb52041c159ac attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:26:00,915 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:26:04,393 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:26:09,756 WARNING fast_flights 7d130f17bb57e744 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:26:45,126 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:26:50,223 WARNING fast_flights 378ef5a776ad1571 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:27:25,073 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:27:29,591 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:27:35,316 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:27:39,430 WARNING fast_flights 2f8c97a48c67d95c attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:28:14,049 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:28:18,674 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:28:24,738 WARNING fast_flights 971264cb47b63b71 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:29:00,777 WARNING fast_flights 971264cb47b63b71 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:30:04,788 WARNING fast_flights 971264cb47b63b71 attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:32:04,788 INFO A tier1 WAW-LAX 2026-11-30: fast_flights error (0 offers); trying next source
-2026-12-12 01:32:08,647 WARNING fast_flights a92d81467f5e7cf9 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:32:42,357 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:32:45,787 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:32:50,995 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:32:57,117 WARNING fast_flights c3d7f3fac2907eee attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:33:33,069 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
-2026-12-12 01:33:38,760 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:33:42,697 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:33:46,508 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:33:50,149 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:33:55,941 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:34:00,357 WARNING fast_flights 5b6d0e65f6ddb8b7 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:34:33,964 WARNING fast_flights 5b6d0e65f6ddb8b7 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:35:38,194 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:35:41,750 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:35:46,379 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:35:51,532 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:35:56,341 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:36:01,415 WARNING fast_flights af00eb0817ba3978 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:36:36,142 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:36:42,091 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:36:46,331 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:36:51,645 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:36:55,792 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:36:59,071 WARNING fast_flights 02b89502ec35e7e4 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:37:32,376 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:37:37,773 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:37:43,878 WARNING fast_flights 2fa371f1a2513f48 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:38:18,443 WARNING fast_flights 2fa371f1a2513f48 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:39:23,829 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:39:29,682 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:39:33,947 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:39:39,065 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:39:44,491 WARNING fast_flights 2d3a72697342c559 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:40:17,888 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:40:22,467 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:40:27,989 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
-2026-12-12 01:40:33,344 WARNING fast_flights b301d3bac44dc7ea attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:41:06,496 WARNING fast_flights b301d3bac44dc7ea attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:42:10,687 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:42:16,269 WARNING fast_flights 3221f5d3c51fecf5 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:42:49,713 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:42:55,020 WARNING fast_flights 18f4f9def0a7ebe6 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:43:29,127 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:43:35,365 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:43:40,573 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:43:46,368 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:43:51,242 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:43:54,797 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:44:00,345 WARNING fast_flights b72c3c4863b6c65d attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:44:34,573 WARNING fast_flights b72c3c4863b6c65d attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:45:39,805 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:45:44,791 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:45:49,974 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:45:54,250 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:00,325 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:04,810 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:08,481 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:12,756 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:17,901 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:21,756 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:25,554 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:30,545 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:46:34,333 WARNING fast_flights 4235c4247464abcc attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:47:08,298 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:47:13,521 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:47:16,948 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:47:22,467 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:47:25,891 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:47:31,021 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:47:36,547 WARNING fast_flights 462a3ba455249fc0 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:48:11,296 WARNING fast_flights 462a3ba455249fc0 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:49:15,979 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:49:21,556 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:49:27,603 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:49:32,837 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:49:37,751 WARNING fast_flights 58670a8bac0dfea1 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:50:12,948 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:50:16,855 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:50:21,676 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:50:25,964 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:50:31,062 WARNING fast_flights 62aee8e843ae6a35 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:51:06,807 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:51:11,018 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
-2026-12-12 01:51:16,705 WARNING fast_flights 2979f1a461e74ca9 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:51:52,688 WARNING h2 connection driver error: connection reset
-2026-12-12 01:51:52,896 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:51:57,161 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:52:02,154 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:52:07,943 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:52:12,469 WARNING fast_flights 5eb95047196fd683 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:52:45,970 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:52:50,358 WARNING fast_flights 69f455a903d2d476 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:53:24,243 WARNING fast_flights 69f455a903d2d476 attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:54:30,122 WARNING fast_flights 69f455a903d2d476 attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:56:30,123 INFO A tier1 VIE-LAX 2026-12-02: fast_flights error (0 offers); trying next source
-2026-12-12 01:56:34,389 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:56:39,049 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:56:43,589 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:56:47,298 WARNING fast_flights 6590da519e83b250 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:57:21,574 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:27,204 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:32,916 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:37,752 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:41,396 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:44,954 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:50,577 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:57:55,295 WARNING fast_flights 182f1d056a783976 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:58:29,341 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:58:34,114 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:58:38,226 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:58:43,732 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:58:48,966 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:58:55,149 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:58:59,057 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:59:02,822 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:59:07,599 WARNING fast_flights b54fd6041dfd048f attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 01:59:42,080 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:59:46,409 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 01:59:52,323 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 01:59:56,731 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:00,599 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:04,808 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:10,144 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:15,700 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:19,687 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:24,975 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:29,343 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:32,961 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:36,744 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:42,266 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:00:47,910 WARNING fast_flights 611ef200ddab94ca attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 02:01:23,129 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:27,160 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:33,088 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:39,284 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:42,628 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:46,280 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:52,372 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:01:58,551 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:02:02,271 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:02:07,962 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:02:11,396 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:02:16,646 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:02:20,300 WARNING fast_flights aefd6afa943cd179 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 02:02:55,419 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:02:59,542 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:03:03,936 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:03:07,389 WARNING fast_flights 00b92ff75318af78 attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 02:03:43,286 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
-2026-12-12 02:03:47,114 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
-2026-12-12 02:03:50,490 WARNING fast_flights f2a21da31bfd313b attempt 1: no ds:1 data in page (layout changed or blocked)
-2026-12-12 02:04:26,627 WARNING fast_flights f2a21da31bfd313b attempt 2: no ds:1 data in page (layout changed or blocked)
-2026-12-12 02:05:31,438 WARNING fast_flights f2a21da31bfd313b attempt 3: no ds:1 data in page (layout changed or blocked)
-2026-12-12 02:07:31,438 ERROR circuit breaker open for fast_flights
-2026-12-12 02:07:31,438 INFO A tier1 WAW-LAX 2026-12-04: fast_flights error (0 offers); trying next source
-2026-12-12 02:07:31,643 WARNING searchapi f2a21da31bfd313b attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:08:01,813 WARNING searchapi f2a21da31bfd313b attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:09:02,157 WARNING searchapi f2a21da31bfd313b attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:11:02,158 INFO A tier1 WAW-LAX 2026-12-04: searchapi error (0 offers); trying next source
-2026-12-12 02:11:02,257 INFO A tier1 WAW-LAX 2026-12-04: serpapi error (0 offers)
-2026-12-12 02:11:02,446 WARNING searchapi e911d49f85776bad attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:11:32,629 WARNING searchapi e911d49f85776bad attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:12:32,802 WARNING searchapi e911d49f85776bad attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:14:32,802 INFO A tier1 MUC-SAN 2026-12-04: searchapi error (0 offers); trying next source
-2026-12-12 02:14:32,888 INFO A tier1 MUC-SAN 2026-12-04: serpapi error (0 offers)
-2026-12-12 02:14:33,155 WARNING searchapi 2703c18cfd5bf811 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:15:03,285 WARNING searchapi 2703c18cfd5bf811 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:16:03,445 WARNING searchapi 2703c18cfd5bf811 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:18:03,445 INFO A tier1 MUC-LAX 2026-12-04: searchapi error (0 offers); trying next source
-2026-12-12 02:18:03,582 INFO A tier1 MUC-LAX 2026-12-04: serpapi error (0 offers)
-2026-12-12 02:18:03,826 WARNING searchapi 3587e1ce7c99bf0d attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:18:34,054 WARNING searchapi 3587e1ce7c99bf0d attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:19:34,187 WARNING searchapi 3587e1ce7c99bf0d attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:21:34,187 INFO A tier1 VIE-SAN 2026-12-04: searchapi error (0 offers); trying next source
-2026-12-12 02:21:34,270 INFO A tier1 VIE-SAN 2026-12-04: serpapi error (0 offers)
-2026-12-12 02:21:34,399 WARNING searchapi 2fa8e92107ea2260 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:22:04,573 WARNING searchapi 2fa8e92107ea2260 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:23:06,653 WARNING searchapi 2fa8e92107ea2260 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:25:06,654 INFO A tier1 VIE-LAX 2026-12-04: searchapi error (0 offers); trying next source
-2026-12-12 02:25:06,747 INFO A tier1 VIE-LAX 2026-12-04: serpapi error (0 offers)
-2026-12-12 02:25:06,909 WARNING searchapi d769cb73b381c371 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:25:37,049 WARNING searchapi d769cb73b381c371 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:26:37,193 WARNING searchapi d769cb73b381c371 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:28:37,194 INFO A tier1 WAW-SAN 2026-12-05: searchapi error (0 offers); trying next source
-2026-12-12 02:28:37,281 INFO A tier1 WAW-SAN 2026-12-05: serpapi error (0 offers)
-2026-12-12 02:28:37,470 WARNING searchapi 4963dc3a8dc1a095 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:29:07,601 WARNING searchapi 4963dc3a8dc1a095 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:30:07,782 WARNING searchapi 4963dc3a8dc1a095 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
-2026-12-12 02:32:07,782 ERROR circuit breaker open for searchapi
-2026-12-12 02:32:07,783 INFO A tier1 WAW-LAX 2026-12-05: searchapi error (0 offers); trying next source
-2026-12-12 02:32:07,893 ERROR circuit breaker open for serpapi
-2026-12-12 02:32:07,893 INFO A tier1 WAW-LAX 2026-12-05: serpapi error (0 offers)
-2026-12-12 02:32:08,169 INFO stage A done: 0 records, 488 free requests used
-2026-12-12 02:32:10,174 INFO done: 351/372 queries ok (94%), 0 records, free requests 488/950
+2026-12-12 22:48:45,825 INFO capability report: {"fast_flights": {"available": true, "reason": "", "checked_bags": true, "carry_on_bags": true, "exclude_basic_economy": true, "hide_separate_and_self_transfer": true, "currency": true, "max_stops": true, "max_duration_minutes": true, "min_layover_minutes": true, "max_layover_minutes": true, "multi_city": true, "return_options": "via tracker tfs extension (FlightData field 4); not native", "date_grid": false, "version": "3.1.0", "eu_consent_cookie": false, "streams_full_results": false, "parser": "tracker parse_payload (both buckets, flight numbers)"}, "fast_flights_fork": {"available": true, "reason": "", "checked_bags": true, "carry_on_bags": true, "exclude_basic_economy": true, "hide_separate_and_self_transfer": true, "currency": true, "max_stops": true, "max_duration_minutes": true, "min_layover_minutes": true, "max_layover_minutes": true, "multi_city": true, "return_options": "via tracker tfs extension (FlightData field 4); not native", "date_grid": false, "version": "fork@d162089", "eu_consent_cookie": true, "streams_full_results": true, "parser": "tracker parse_payload"}, "searchapi": {"available": true, "reason": "", "checked_bags": "accepted but no price effect observed", "carry_on_bags": true, "exclude_basic_economy": false, "hide_separate_and_self_transfer": false, "currency": true, "max_stops": true, "max_duration_minutes": false, "multi_city": true, "return_options": "departure_token", "date_grid": false}, "serpapi": {"available": false, "reason": "quota exhausted"}}
+2026-12-12 22:48:45,825 INFO plan: {"date": "2026-12-12", "budget": 950, "date_pairs": 67, "longest_pairs": 13, "stage_a_full": {"A:tier1": 402, "A:tier2": 132, "A:sfo_sjc_oak": 63, "A:tier3": 104}, "stage_a_after_shedding": {"A:tier1": 402, "A:tier2": 132, "A:sfo_sjc_oak": 63, "A:tier3": 41}, "shed": {"tier3": 63}, "already_done_today": 0, "reserved_dynamic": {"canary": 2, "return_options": 40, "exclude_basic": 40, "stage_b_openjaw": 200, "separate_probe": 30}, "stages": ["canary", "A", "B", "C", "D"]}
+2026-12-12 22:49:22,345 INFO canary canary MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 22:49:26,712 INFO canary canary MUC-SAN 2026-12-01: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:49:26,931 WARNING searchapi 5a31f5bcb87a7539 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-12 22:49:57,124 WARNING searchapi 5a31f5bcb87a7539 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-12 22:50:57,951 WARNING searchapi 5a31f5bcb87a7539 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-12 22:52:57,951 INFO canary canary MUC-SAN 2026-12-01: searchapi error (0 offers); trying next source
+2026-12-12 22:53:03,071 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 22:53:08,343 INFO A tier1 MUC-SAN 2026-11-25: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:53:14,254 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 22:53:17,719 INFO A tier1 MUC-LAX 2026-11-25: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:53:23,110 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 22:53:27,907 INFO A tier1 VIE-SAN 2026-11-25: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:53:32,512 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 22:53:36,777 INFO A tier1 VIE-LAX 2026-11-25: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:53:40,573 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 22:53:45,672 INFO A tier1 WAW-SAN 2026-11-26: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:53:50,955 WARNING fast_flights bd92294e10e1210e attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:54:26,076 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 22:54:31,187 INFO A tier1 WAW-LAX 2026-11-26: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:54:37,273 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 22:54:41,801 ERROR circuit breaker open for fast_flights_fork
+2026-12-12 22:54:41,801 INFO A tier1 MUC-SAN 2026-11-26: fast_flights_fork error (0 offers); trying next source
+2026-12-12 22:54:47,977 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 22:54:52,408 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 22:54:57,081 WARNING fast_flights ae42cc7e5e6f3ed1 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:55:31,625 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 22:55:37,109 WARNING fast_flights 79bb27022498559c attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:56:11,828 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 22:56:17,650 WARNING fast_flights 51dbb03bc04e84db attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:56:52,069 WARNING fast_flights 51dbb03bc04e84db attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:57:55,630 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 22:58:01,553 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 22:58:04,861 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 22:58:09,080 WARNING fast_flights 37e57ebff635e95f attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:58:44,912 WARNING fast_flights 37e57ebff635e95f attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 22:59:49,269 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 22:59:55,088 WARNING fast_flights 0e4d31b511055be5 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:00:29,124 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:00:34,229 WARNING fast_flights 3b09f76f34cae7c2 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:01:08,516 WARNING fast_flights 3b09f76f34cae7c2 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:02:14,638 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:02:18,562 WARNING fast_flights ccc74a54bf5a2e1b attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:02:52,151 WARNING fast_flights ccc74a54bf5a2e1b attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:03:56,908 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:04:01,420 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:04:05,557 WARNING fast_flights 5ee4a1f666a57a7d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:04:41,650 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:04:45,338 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:04:49,365 WARNING fast_flights 1007a6aaa65767f8 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:05:22,619 WARNING fast_flights 1007a6aaa65767f8 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:06:28,694 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:06:32,836 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-12 23:06:38,292 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-12 23:06:43,960 WARNING fast_flights 0f9e613e053891ce attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:07:18,327 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:22,344 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:27,029 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:31,537 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:37,741 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:41,975 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:47,273 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:51,542 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-12 23:07:54,852 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-12 23:08:00,462 WARNING fast_flights 99defe4f06e948c7 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:08:35,657 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-12 23:08:41,384 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 23:08:47,283 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 23:08:51,290 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 23:08:56,365 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 23:09:01,668 WARNING fast_flights b35913c9c50ade9e attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:09:35,610 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 23:09:41,818 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-12 23:09:45,370 WARNING fast_flights f0b489b47f249b11 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:10:20,877 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-12 23:10:25,475 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-12 23:10:29,566 WARNING fast_flights e5105b1c75421285 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:11:05,108 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-12 23:11:08,983 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-12 23:11:13,350 WARNING fast_flights f71d0b13075e1399 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:11:48,796 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-12 23:11:52,410 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-12 23:11:57,364 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-12 23:12:03,000 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-12 23:12:08,785 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-12 23:12:14,487 WARNING fast_flights eaa82aa32481628b attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:12:48,997 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-12 23:12:54,006 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-12 23:12:58,039 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-12 23:13:03,892 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-12 23:13:09,849 WARNING fast_flights 6a355f258c7c9269 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:13:44,278 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-12 23:13:48,747 INFO A tier1 MUC-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-12 23:13:53,094 INFO A tier1 MUC-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-12 23:13:59,125 WARNING fast_flights 476fe095357734e2 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:14:34,442 INFO A tier1 VIE-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-12 23:14:39,247 INFO A tier1 VIE-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-12 23:14:45,556 INFO A tier1 WAW-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-12 23:14:50,419 WARNING fast_flights d6df4e35633dfeac attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:15:24,348 WARNING fast_flights d6df4e35633dfeac attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:16:29,394 INFO A tier1 WAW-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-12 23:16:35,218 INFO A tier1 MUC-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-12 23:16:39,865 INFO A tier1 MUC-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-12 23:16:45,525 INFO A tier1 VIE-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-12 23:16:49,358 INFO A tier1 VIE-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-12 23:16:53,367 WARNING fast_flights 2016ef6dc42f5071 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:17:29,603 INFO A tier1 WAW-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-12 23:17:34,753 INFO A tier1 WAW-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-12 23:17:38,269 INFO A tier1 MUC-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-12 23:17:42,880 WARNING fast_flights 626a95cf1afff473 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:18:17,912 INFO A tier1 MUC-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-12 23:18:22,112 INFO A tier1 VIE-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-12 23:18:27,426 INFO A tier1 VIE-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-12 23:18:31,164 INFO A tier1 WAW-SAN 2026-12-07: fast_flights empty (0 offers); trying next source
+2026-12-12 23:18:35,976 WARNING fast_flights e9ce5ab8d73efe68 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:19:12,257 INFO A tier1 WAW-LAX 2026-12-07: fast_flights empty (0 offers); trying next source
+2026-12-12 23:19:15,593 WARNING fast_flights 41da5e2e0989d8e1 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:19:51,278 WARNING fast_flights 41da5e2e0989d8e1 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:20:56,494 INFO A tier1 MUC-SAN 2026-12-07: fast_flights empty (0 offers); trying next source
+2026-12-12 23:21:02,112 INFO A tier1 MUC-LAX 2026-12-07: fast_flights empty (0 offers); trying next source
+2026-12-12 23:21:06,113 INFO A tier1 VIE-SAN 2026-12-07: fast_flights empty (0 offers); trying next source
+2026-12-12 23:21:10,058 INFO A tier1 VIE-LAX 2026-12-07: fast_flights empty (0 offers); trying next source
+2026-12-12 23:21:13,503 INFO A tier1 WAW-SAN 2026-12-08: fast_flights empty (0 offers); trying next source
+2026-12-12 23:21:19,232 WARNING fast_flights 7cbe468d979c7005 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:21:53,515 INFO A tier1 WAW-LAX 2026-12-08: fast_flights empty (0 offers); trying next source
+2026-12-12 23:21:57,370 WARNING fast_flights e4d24f1dae92c001 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:22:31,528 WARNING fast_flights e4d24f1dae92c001 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:23:35,962 WARNING fast_flights e4d24f1dae92c001 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:25:35,962 INFO A tier1 MUC-SAN 2026-11-25: fast_flights error (0 offers); trying next source
+2026-12-12 23:25:40,326 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:25:44,849 WARNING fast_flights 38f05e9c2ed55dc9 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:26:20,498 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:26:26,495 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:26:31,528 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:26:35,791 WARNING fast_flights 70168a57d6e8c006 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:27:11,320 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:27:16,599 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:27:22,396 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:27:28,097 WARNING fast_flights cb63450946487913 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:28:01,780 WARNING fast_flights cb63450946487913 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:29:05,571 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:10,922 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:15,733 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:19,384 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:24,430 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:27,837 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:33,458 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:38,536 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:43,222 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:29:46,972 WARNING fast_flights a10406c49af52b86 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:30:21,021 WARNING fast_flights a10406c49af52b86 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:31:25,818 WARNING fast_flights a10406c49af52b86 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:33:25,819 INFO A tier1 WAW-LAX 2026-11-26: fast_flights error (0 offers); trying next source
+2026-12-12 23:33:31,217 WARNING fast_flights 937e7c5eb799ea77 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:34:05,545 WARNING fast_flights 937e7c5eb799ea77 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:35:10,428 WARNING fast_flights 937e7c5eb799ea77 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:37:10,428 INFO A tier1 MUC-SAN 2026-11-25: fast_flights error (0 offers); trying next source
+2026-12-12 23:37:15,699 WARNING fast_flights 53c5a13a93a9ede5 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:37:50,212 WARNING fast_flights 53c5a13a93a9ede5 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:38:56,329 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:39:01,503 WARNING fast_flights 07d23b827d785292 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:39:36,743 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:39:41,741 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:39:45,217 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:39:50,685 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:39:54,805 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:40:00,559 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:40:05,380 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:40:11,461 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:40:15,212 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:40:19,146 WARNING fast_flights 2f68b991b2ff959f attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:40:54,559 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:40:59,093 WARNING fast_flights 550283c50cec44a0 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:41:32,833 INFO A tier1 MUC-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:41:36,943 WARNING fast_flights f8ff81b48de0a0e9 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:42:12,190 INFO A tier1 MUC-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:17,363 INFO A tier1 VIE-SAN 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:22,337 INFO A tier1 VIE-LAX 2026-11-25: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:27,848 INFO A tier1 WAW-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:33,667 INFO A tier1 WAW-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:38,042 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:42,767 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:46,520 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:50,496 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:42:54,278 WARNING fast_flights 4d384a3f6c2d7483 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:43:29,591 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:43:34,255 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:43:37,978 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:43:41,995 WARNING fast_flights cf6f265b935efe9a attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:44:16,606 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:44:20,642 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:44:25,071 WARNING fast_flights fb46c717f89d84db attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:44:59,308 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:45:05,006 WARNING fast_flights b6ef70625074236e attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:45:40,304 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:45:43,840 WARNING fast_flights 02301bc072467e31 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:46:19,070 WARNING fast_flights 02301bc072467e31 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:47:24,300 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:47:30,494 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:47:36,519 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:47:41,756 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:47:47,682 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:47:51,145 WARNING fast_flights 0ba69f88a7d8192c attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:48:26,094 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:48:30,506 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:48:34,673 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:48:38,530 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:48:44,576 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:48:50,236 WARNING fast_flights 165191903d699bd8 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:49:24,954 WARNING fast_flights 165191903d699bd8 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:50:29,412 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:50:34,763 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:50:39,535 WARNING fast_flights d0e5bb533995925e attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:51:14,525 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:51:19,896 INFO A tier1 MUC-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:51:24,917 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:51:29,884 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:51:34,518 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:51:39,160 WARNING fast_flights da4056d0cd21e932 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:52:13,219 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:52:17,550 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:52:22,162 WARNING fast_flights 799de57684489549 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:52:56,693 WARNING fast_flights 799de57684489549 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:54:02,477 WARNING fast_flights 799de57684489549 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:56:02,477 INFO A tier1 MUC-SAN 2026-11-26: fast_flights error (0 offers); trying next source
+2026-12-12 23:56:06,040 INFO A tier1 MUC-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:56:09,787 INFO A tier1 VIE-SAN 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:56:13,796 WARNING fast_flights 66123885c2da86c9 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:56:48,276 INFO A tier1 VIE-LAX 2026-11-26: fast_flights empty (0 offers); trying next source
+2026-12-12 23:56:53,368 WARNING fast_flights ca3b663daedca3e6 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:57:28,876 INFO A tier1 WAW-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:57:34,955 INFO A tier1 WAW-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:57:39,377 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:57:44,210 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:57:47,890 WARNING fast_flights b76faefbada5970f attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:58:22,064 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:58:26,620 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-12 23:58:32,170 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:58:37,095 WARNING fast_flights 5a4c083c32476eca attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:59:12,829 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-12 23:59:18,412 WARNING fast_flights 4c672dbdb15c8e30 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-12 23:59:51,705 WARNING fast_flights 4c672dbdb15c8e30 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:00:55,515 WARNING fast_flights 4c672dbdb15c8e30 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:02:55,515 INFO A tier1 MUC-SAN 2026-11-27: fast_flights error (0 offers); trying next source
+2026-12-13 00:02:59,916 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:03:04,230 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:03:07,643 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:03:12,578 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:03:16,159 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:03:20,737 WARNING fast_flights 8f13af030e5ff824 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:03:55,746 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:03:59,460 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:04:04,648 WARNING fast_flights df0c81d23bd22fdf attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:04:38,181 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:04:42,832 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:04:47,345 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:04:52,794 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:04:56,860 WARNING fast_flights 2b2aaf18291a9e8d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:05:31,837 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:05:35,340 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:05:39,357 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:05:43,967 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:05:48,044 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:05:51,949 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:05:57,685 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:06:01,656 WARNING fast_flights 9c2e83bad27561b1 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:06:35,961 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:06:40,181 WARNING fast_flights 4b61351b98dd49c7 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:07:14,853 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:07:19,446 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:07:23,200 WARNING fast_flights 31bbb3b1209780de attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:07:56,507 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:08:00,234 WARNING fast_flights d4e19fc1e5f03844 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:08:34,625 WARNING fast_flights d4e19fc1e5f03844 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:09:40,082 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:09:43,970 INFO A tier1 MUC-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:09:48,142 INFO A tier1 MUC-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:09:53,077 INFO A tier1 VIE-SAN 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:09:59,054 WARNING fast_flights 2e650fe6150b2aec attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:10:33,543 INFO A tier1 VIE-LAX 2026-11-27: fast_flights empty (0 offers); trying next source
+2026-12-13 00:10:37,381 INFO A tier1 WAW-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:10:43,077 INFO A tier1 WAW-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:10:49,223 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:10:53,406 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:10:58,040 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:03,753 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:07,691 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:11,571 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:17,433 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:22,353 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:25,833 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:30,895 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:36,032 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:11:39,364 WARNING fast_flights 7a986db7c5b21ee3 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:12:15,097 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:12:19,398 WARNING fast_flights a4f38f2988dfc8e4 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:12:53,247 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:12:57,852 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:13:03,175 WARNING fast_flights ec8d29ed13108819 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:13:37,005 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:13:40,666 WARNING fast_flights 83e2cc1bab694225 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:14:14,593 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:20,113 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:26,044 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:31,711 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:36,279 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:41,164 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:45,049 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:49,941 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:14:55,394 WARNING fast_flights c2294116c9bb0550 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:15:29,955 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:15:33,644 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:15:38,274 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:15:44,277 WARNING fast_flights 7f37c6070e1c71d7 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:16:19,617 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:16:24,478 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:16:29,844 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:16:34,305 WARNING fast_flights e9d3a71c13ea745c attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:17:08,234 WARNING fast_flights e9d3a71c13ea745c attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:18:12,606 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:18:18,464 WARNING fast_flights 1fe303074d125f2f attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:18:52,272 INFO A tier1 MUC-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:18:56,965 WARNING fast_flights 0327ef4ed50def67 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:19:31,266 INFO A tier1 MUC-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:19:37,416 INFO A tier1 VIE-SAN 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:19:42,090 INFO A tier1 VIE-LAX 2026-11-28: fast_flights empty (0 offers); trying next source
+2026-12-13 00:19:46,719 INFO A tier1 WAW-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:19:50,351 INFO A tier1 WAW-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:19:56,584 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:20:02,135 WARNING fast_flights 3abaed794b6b6484 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:20:37,857 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:20:42,937 WARNING fast_flights 2dac0b5c5f77ed4b attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:21:16,817 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:21:22,952 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:21:27,172 WARNING fast_flights eeaa42b2715bbf6c attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:22:01,258 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:22:06,106 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:22:11,641 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:22:16,723 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:22:21,712 WARNING fast_flights f866320edf4e0ee5 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:22:55,539 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:22:59,379 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:23:04,029 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:23:08,323 WARNING fast_flights 314dc44d50c0e5cd attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:23:44,563 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:23:50,230 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:23:56,158 WARNING fast_flights a7a16ff03c8f9d37 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:24:29,967 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:24:33,570 WARNING fast_flights e02ad23264774aa5 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:25:07,760 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:25:11,043 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:25:14,955 WARNING fast_flights 4cd3cb31940772eb attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:25:49,131 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:25:52,499 WARNING fast_flights 7d130f17bb57e744 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:26:26,897 WARNING fast_flights 7d130f17bb57e744 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:27:30,410 WARNING fast_flights 7d130f17bb57e744 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:29:30,410 INFO A tier1 WAW-LAX 2026-11-30: fast_flights error (0 offers); trying next source
+2026-12-13 00:29:36,472 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:29:40,716 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:29:44,944 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:29:51,138 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:29:56,560 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:30:02,203 WARNING fast_flights 971264cb47b63b71 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:30:36,642 WARNING fast_flights 971264cb47b63b71 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:31:41,237 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:31:45,367 INFO A tier1 MUC-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:31:51,154 INFO A tier1 MUC-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:31:56,589 INFO A tier1 VIE-SAN 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:32:00,779 INFO A tier1 VIE-LAX 2026-11-29: fast_flights empty (0 offers); trying next source
+2026-12-13 00:32:04,351 WARNING fast_flights 880c5dec91f4b59a attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:32:39,345 INFO A tier1 WAW-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:32:42,614 WARNING fast_flights 620246f87710645d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:33:17,154 INFO A tier1 WAW-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:33:20,806 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:33:24,887 WARNING fast_flights d4423eaaf8704beb attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:34:00,811 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:34:06,794 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:34:11,495 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:34:14,890 WARNING fast_flights bcba6f67d3080657 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:34:48,445 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:34:53,614 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:34:56,921 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:35:01,148 WARNING fast_flights e582e47ae823ecc2 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:35:35,050 WARNING fast_flights e582e47ae823ecc2 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:36:38,422 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:36:43,318 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:36:48,008 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:36:51,343 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:36:56,081 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:36:59,536 WARNING fast_flights 4a4f20db8d47bed1 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:37:34,152 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:37:40,204 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:37:45,199 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:37:49,885 WARNING fast_flights 2fa371f1a2513f48 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:38:24,314 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:38:29,588 WARNING fast_flights 63d21f142fe3186e attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:39:05,407 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:39:11,382 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:39:14,758 INFO A tier1 MUC-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:39:18,456 INFO A tier1 MUC-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:39:24,269 INFO A tier1 VIE-SAN 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:39:30,008 WARNING fast_flights 2d8e94ca24793591 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:40:05,696 INFO A tier1 VIE-LAX 2026-11-30: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:10,042 INFO A tier1 WAW-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:14,784 INFO A tier1 WAW-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:18,353 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:22,576 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:27,910 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:33,336 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:39,203 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:42,821 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:47,112 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:40:52,161 WARNING fast_flights a8e1d741c4935a8f attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:41:26,796 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:41:32,867 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:41:38,190 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:41:44,445 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:41:48,693 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:41:54,161 WARNING fast_flights 691f14fbdf0cc387 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:42:29,229 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:42:32,755 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:42:36,594 WARNING fast_flights 44f06e9b79d7e9e1 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:43:10,513 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:16,442 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:21,291 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:26,841 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:32,281 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:38,193 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:41,560 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:43:46,808 WARNING fast_flights 2c33436cd580cee8 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:44:20,559 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:44:24,285 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:44:28,530 WARNING fast_flights 9ac422805cb4576d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:45:04,495 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:10,371 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:15,731 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:19,693 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:24,722 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:28,215 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:32,474 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:37,559 INFO A tier1 MUC-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:43,181 INFO A tier1 MUC-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:47,952 INFO A tier1 VIE-SAN 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:53,025 INFO A tier1 VIE-LAX 2026-12-01: fast_flights empty (0 offers); trying next source
+2026-12-13 00:45:56,762 INFO A tier1 WAW-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:46:02,925 WARNING fast_flights 9453b93266637548 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:46:36,299 INFO A tier1 WAW-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:46:40,838 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:46:45,570 WARNING fast_flights b7c5faf62935f29d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:47:19,107 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:47:24,397 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:47:27,997 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:47:32,082 WARNING fast_flights 808fef419893beac attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:48:05,379 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:48:10,031 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:48:15,176 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:48:20,042 WARNING fast_flights 6590da519e83b250 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:48:53,292 WARNING fast_flights 6590da519e83b250 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:49:57,291 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:50:03,159 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:50:09,329 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:50:15,356 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:50:20,684 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:50:26,908 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:50:32,454 WARNING fast_flights 69f6256a4bb3d3db attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:51:06,215 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:10,645 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:14,514 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:17,913 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:21,510 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:26,906 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:32,927 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:51:37,469 WARNING fast_flights b994ed019eb58b01 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:52:13,350 WARNING fast_flights b994ed019eb58b01 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:53:18,582 WARNING fast_flights b994ed019eb58b01 attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:55:18,582 INFO A tier1 VIE-SAN 2026-12-02: fast_flights error (0 offers); trying next source
+2026-12-13 00:55:22,579 WARNING fast_flights 1f190e6b3349ec06 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:55:55,996 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:55:59,602 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:04,119 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:08,351 INFO A tier1 MUC-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:14,056 INFO A tier1 MUC-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:19,663 INFO A tier1 VIE-SAN 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:25,137 INFO A tier1 VIE-LAX 2026-12-02: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:28,736 INFO A tier1 WAW-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:34,227 INFO A tier1 WAW-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:40,565 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:44,500 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:50,361 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:55,534 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:56:59,001 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 00:57:02,324 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 00:57:06,349 WARNING fast_flights 611ef200ddab94ca attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:57:41,678 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:57:44,986 WARNING fast_flights c4584c16f50ed4f7 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:58:18,566 WARNING fast_flights c4584c16f50ed4f7 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 00:59:22,867 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 00:59:28,918 WARNING fast_flights 94e391f3d333cbf4 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:00:02,293 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:00:08,204 WARNING fast_flights 8afb9993e43e23e5 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:00:42,479 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:00:46,623 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:00:50,942 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:00:54,996 WARNING fast_flights b1216828fb6a6030 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:01:30,901 WARNING fast_flights b1216828fb6a6030 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:02:35,976 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:02:41,427 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:02:44,779 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:02:50,959 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:02:54,700 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:02:58,772 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:03:02,542 INFO A tier1 MUC-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:03:08,703 INFO A tier1 MUC-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:03:12,794 INFO A tier1 VIE-SAN 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:03:18,598 WARNING fast_flights 00b92ff75318af78 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:03:53,573 INFO A tier1 VIE-LAX 2026-12-03: fast_flights empty (0 offers); trying next source
+2026-12-13 01:03:59,727 INFO A tier1 WAW-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:04:02,954 WARNING fast_flights f2a21da31bfd313b attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:04:38,624 WARNING fast_flights f2a21da31bfd313b attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:05:42,755 INFO A tier1 WAW-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:05:48,610 INFO A tier1 MUC-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:05:52,698 WARNING fast_flights 2703c18cfd5bf811 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:06:26,335 INFO A tier1 MUC-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:06:30,432 WARNING fast_flights 3587e1ce7c99bf0d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:07:06,401 WARNING fast_flights 3587e1ce7c99bf0d attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:08:10,873 INFO A tier1 VIE-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:08:15,763 INFO A tier1 VIE-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:08:21,821 WARNING fast_flights d769cb73b381c371 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:08:56,985 INFO A tier1 WAW-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:09:02,998 WARNING fast_flights 4963dc3a8dc1a095 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:09:38,048 INFO A tier1 WAW-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:09:43,491 INFO A tier1 MUC-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:09:46,981 INFO A tier1 MUC-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:09:52,482 INFO A tier1 VIE-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:09:56,666 INFO A tier1 VIE-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:10:02,561 WARNING fast_flights 8cd3205e24c06471 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:10:37,643 WARNING fast_flights 8cd3205e24c06471 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:11:43,480 INFO A tier1 WAW-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:11:47,446 WARNING fast_flights d9af0372a11c1ba0 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:12:22,182 INFO A tier1 WAW-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:12:27,119 WARNING fast_flights b815c8bae71603a2 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:13:02,973 INFO A tier1 MUC-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:13:09,046 INFO A tier1 MUC-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:13:14,769 INFO A tier1 VIE-SAN 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:13:19,823 WARNING fast_flights 8365c2ee0b0e3a96 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:13:55,025 WARNING fast_flights 8365c2ee0b0e3a96 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:14:59,087 INFO A tier1 VIE-LAX 2026-12-04: fast_flights empty (0 offers); trying next source
+2026-12-13 01:15:04,539 INFO A tier1 WAW-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:15:08,146 INFO A tier1 WAW-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:15:11,943 WARNING fast_flights 7e774c5f1ff6408d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:15:47,734 WARNING fast_flights 7e774c5f1ff6408d attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:16:51,146 INFO A tier1 MUC-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:16:55,910 WARNING fast_flights ba11fbd8a8b74990 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:17:31,318 WARNING fast_flights ba11fbd8a8b74990 attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:18:36,721 INFO A tier1 MUC-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:18:40,139 WARNING fast_flights 03d3919bfe95637f attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:19:15,841 INFO A tier1 VIE-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:19:22,158 INFO A tier1 VIE-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:19:27,021 INFO A tier1 WAW-SAN 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-13 01:19:32,990 INFO A tier1 WAW-LAX 2026-12-06: fast_flights empty (0 offers); trying next source
+2026-12-13 01:19:36,298 WARNING fast_flights 319c9d818517699d attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:20:10,347 WARNING fast_flights 319c9d818517699d attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:21:15,963 INFO A tier1 MUC-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:21:21,738 INFO A tier1 MUC-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:21:25,843 WARNING fast_flights 13a53d3ecdff1533 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:22:00,526 INFO A tier1 VIE-SAN 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:22:05,081 WARNING fast_flights 0055675973daabc2 attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:22:40,095 INFO A tier1 VIE-LAX 2026-12-05: fast_flights empty (0 offers); trying next source
+2026-12-13 01:22:44,940 WARNING fast_flights 5e1dd56d0d0d992e attempt 1: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:23:19,654 WARNING fast_flights 5e1dd56d0d0d992e attempt 2: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:24:24,133 WARNING fast_flights 5e1dd56d0d0d992e attempt 3: no ds:1 data in page (layout changed or blocked)
+2026-12-13 01:26:24,133 ERROR circuit breaker open for fast_flights
+2026-12-13 01:26:24,133 INFO A tier1 WAW-SAN 2026-12-06: fast_flights error (0 offers); trying next source
+2026-12-13 01:26:24,282 WARNING searchapi 5e1dd56d0d0d992e attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:26:54,437 WARNING searchapi 5e1dd56d0d0d992e attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:27:54,593 WARNING searchapi 5e1dd56d0d0d992e attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:29:54,593 INFO A tier1 WAW-SAN 2026-12-06: searchapi error (0 offers); trying next source
+2026-12-13 01:29:54,670 INFO A tier1 WAW-SAN 2026-12-06: serpapi error (0 offers)
+2026-12-13 01:29:54,855 WARNING searchapi 7f5814b416df2a52 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:30:25,059 WARNING searchapi 7f5814b416df2a52 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:31:25,220 WARNING searchapi 7f5814b416df2a52 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:33:25,220 INFO A tier1 WAW-LAX 2026-12-06: searchapi error (0 offers); trying next source
+2026-12-13 01:33:25,316 INFO A tier1 WAW-LAX 2026-12-06: serpapi error (0 offers)
+2026-12-13 01:33:25,549 WARNING searchapi cf1c4a369ccbe113 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:33:55,684 WARNING searchapi cf1c4a369ccbe113 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:34:55,931 WARNING searchapi cf1c4a369ccbe113 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:36:55,931 INFO A tier1 MUC-SAN 2026-12-06: searchapi error (0 offers); trying next source
+2026-12-13 01:36:56,011 INFO A tier1 MUC-SAN 2026-12-06: serpapi error (0 offers)
+2026-12-13 01:36:56,192 WARNING searchapi 81f80acc85474cf3 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:37:26,317 WARNING searchapi 81f80acc85474cf3 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:38:26,455 WARNING searchapi 81f80acc85474cf3 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:40:26,455 INFO A tier1 MUC-LAX 2026-12-06: searchapi error (0 offers); trying next source
+2026-12-13 01:40:26,545 INFO A tier1 MUC-LAX 2026-12-06: serpapi error (0 offers)
+2026-12-13 01:40:26,731 WARNING searchapi ef78ac6d5113e31e attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:40:56,850 WARNING searchapi ef78ac6d5113e31e attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:41:57,015 WARNING searchapi ef78ac6d5113e31e attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:43:57,015 INFO A tier1 VIE-SAN 2026-12-06: searchapi error (0 offers); trying next source
+2026-12-13 01:43:57,107 INFO A tier1 VIE-SAN 2026-12-06: serpapi error (0 offers)
+2026-12-13 01:43:57,297 WARNING searchapi 5cdce042d28ef0a1 attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:44:27,412 WARNING searchapi 5cdce042d28ef0a1 attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:45:27,558 WARNING searchapi 5cdce042d28ef0a1 attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:47:27,559 INFO A tier1 VIE-LAX 2026-12-06: searchapi error (0 offers); trying next source
+2026-12-13 01:47:27,644 INFO A tier1 VIE-LAX 2026-12-06: serpapi error (0 offers)
+2026-12-13 01:47:27,817 WARNING searchapi b7b712a067eede2e attempt 1: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:47:57,933 WARNING searchapi b7b712a067eede2e attempt 2: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:48:58,106 WARNING searchapi b7b712a067eede2e attempt 3: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io.
+2026-12-13 01:50:58,106 ERROR circuit breaker open for searchapi
+2026-12-13 01:50:58,106 INFO A tier1 WAW-SAN 2026-12-07: searchapi error (0 offers); trying next source
+2026-12-13 01:50:58,222 INFO A tier1 WAW-SAN 2026-12-07: serpapi error (0 offers)
+2026-12-13 01:50:58,301 ERROR circuit breaker open for serpapi
+2026-12-13 01:50:58,301 INFO A tier1 WAW-LAX 2026-12-07: serpapi error (0 offers)
+2026-12-13 01:50:58,469 INFO stage A done: 0 records, 558 free requests used
+2026-12-13 01:50:59,895 INFO done: 380/402 queries ok (95%), 0 records, free requests 558/950
