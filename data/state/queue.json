@@ -1,5 +1,5 @@
 {
-"date": "2026-12-12",
+"date": "2026-12-15",
 "tasks": [
 {
 "id": "2b2e753f3903bafb",
@@ -65,7 +65,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
 },
 {
 "id": "355a9fb83f971d4d",
@@ -87,7 +87,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
 },
 {
 "id": "08e44e306045e26d",
@@ -109,7 +109,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 233 (char 232) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
 },
 {
 "id": "bd92294e10e1210e",
@@ -131,7 +131,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 235 (char 234) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
 },
 {
 "id": "6be9a8b7954da8dc",
@@ -1734,10 +1734,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "e8b7cee7b3754c8f",
@@ -2108,10 +2108,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "937e7c5eb799ea77",
@@ -2130,10 +2130,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "53c5a13a93a9ede5",
@@ -2812,10 +2812,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
+"status": "failed",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": null
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "9564f5c798162092",
@@ -3032,10 +3032,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
+"status": "failed",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": null
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "654dc53c4c02b654",
@@ -3186,10 +3186,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "687d30bd564c4814",
@@ -3450,10 +3450,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "26364f1c05558ad9",
@@ -3978,10 +3978,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
+"status": "failed",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": null
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "cfea7ac10890ea56",
@@ -5122,10 +5122,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
+"status": "failed",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": null
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "314dc44d50c0e5cd",
@@ -5276,10 +5276,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "378ef5a776ad1571",
@@ -7322,10 +7322,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "1f190e6b3349ec06",
@@ -7960,10 +7960,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
+"status": "failed",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": null
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "9acbe5dc7b57cc20",
@@ -8664,10 +8664,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
+"status": "failed",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": null
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "5e1dd56d0d0d992e",
@@ -8686,10 +8686,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "7f5814b416df2a52",
@@ -8708,10 +8708,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "searchapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": null
 },
 {
 "id": "cf1c4a369ccbe113",
@@ -8730,10 +8730,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "searchapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": null
 },
 {
 "id": "81f80acc85474cf3",
@@ -8752,10 +8752,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "searchapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": null
 },
 {
 "id": "ef78ac6d5113e31e",
@@ -8774,10 +8774,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "searchapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": null
 },
 {
 "id": "5cdce042d28ef0a1",
@@ -8796,10 +8796,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "searchapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": null
 },
 {
 "id": "b7b712a067eede2e",
@@ -8818,10 +8818,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "searchapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": null
 },
 {
 "id": "f49d6cd2100e4837",
@@ -8840,10 +8840,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
-"source_used": "serpapi",
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: `outbound_date` cannot be in the past."
+"error": null
 },
 {
 "id": "46928f0d9b3005e4",
@@ -8862,10 +8862,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d076fa612eee7265",
@@ -8884,10 +8884,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "88ecd25f06447efd",
@@ -8906,10 +8906,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "8de52e36b936444f",
@@ -8928,10 +8928,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "51cb0fa7b0c3db4d",
@@ -8950,10 +8950,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "e0512a2d62867970",
@@ -8972,10 +8972,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "e80a48c78f3b30ba",
@@ -8994,10 +8994,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "f702410655b5a801",
@@ -9016,10 +9016,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "43b37999d16acbe7",
@@ -9038,10 +9038,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "87ba801987d79d2f",
@@ -9060,10 +9060,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "004ef74b4806abe1",
@@ -9082,10 +9082,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "46d84fe4235f40b2",
@@ -9104,10 +9104,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "b0c94d4879828a70",
@@ -9126,10 +9126,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "69bd31d0b8b0d15d",
@@ -9148,10 +9148,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "271528014a4a4240",
@@ -9170,10 +9170,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "59496f804cd827b8",
@@ -9192,10 +9192,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "6bed1d5a5ae2481f",
@@ -9214,10 +9214,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a74a959b59dcfa90",
@@ -9236,10 +9236,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a51e519c39fd4aae",
@@ -9258,10 +9258,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "af12ecc47ea085a4",
@@ -9280,10 +9280,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "bad7e2a1871b3de3",
@@ -9302,10 +9302,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "90e3ab7ce5129cbe",
@@ -9324,10 +9324,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "7b03c500722d4737",
@@ -9346,10 +9346,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "b24b0fe6f98a1288",
@@ -9368,10 +9368,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "8c6c8f1dcde2e3e8",
@@ -9390,10 +9390,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "5138d3c42f8bdaae",
@@ -9412,10 +9412,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "2b9356c17152afe4",
@@ -9434,10 +9434,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "55e0af52d169ea35",
@@ -9456,10 +9456,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c92465080a374bd6",
@@ -9478,10 +9478,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "8aa2bb85c10c0dae",
@@ -9500,10 +9500,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "2411359d92b195d8",
@@ -9522,10 +9522,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "4087d84a1a48ac10",
@@ -9544,10 +9544,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "34df045af1a174fe",
@@ -9566,10 +9566,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "07a104b25de4ce96",
@@ -9588,10 +9588,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "cf7739ac7410322d",
@@ -9610,10 +9610,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c9624f58ba63adfb",
@@ -9632,10 +9632,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "6d3e2d4fb1fec57d",
@@ -9654,10 +9654,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "51c2af14d75a347e",
@@ -9676,10 +9676,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "46fd30b5aa690b2a",
@@ -9698,10 +9698,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "79ebccb573715264",
@@ -9720,10 +9720,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "27c72d089b41e46b",
@@ -9742,10 +9742,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "14229e744692edd6",
@@ -9764,10 +9764,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "383d9ba90b7d6267",
@@ -9786,10 +9786,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "584800781c6ec0cc",
@@ -9808,10 +9808,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "5588ea812a19a1a4",
@@ -9830,10 +9830,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "4ab3a44e9d25b638",
@@ -9852,10 +9852,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "cfaf7343c122e448",
@@ -9874,10 +9874,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "42479618ef008c3a",
@@ -9896,10 +9896,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "66119d05397ee9fc",
@@ -9918,10 +9918,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "11ee2431f42731f6",
@@ -9940,10 +9940,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "fab7561c0c52666c",
@@ -9962,10 +9962,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "eb7150ea6e89650e",
@@ -9984,10 +9984,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "ba3cd646a4457a91",
@@ -10006,10 +10006,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "da71f8ed17bdd8ed",
@@ -10028,10 +10028,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "591b40018ac3b1c9",
@@ -10050,10 +10050,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d79ac46dd0b6c7f0",
@@ -10072,10 +10072,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "53a0cb57440a177a",
@@ -10094,10 +10094,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "916f507609a89994",
@@ -10116,10 +10116,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "7f7c0ecdf94c52dc",
@@ -10138,10 +10138,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "153664a241553fae",
@@ -10160,10 +10160,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "31658a05cddc63b7",
@@ -10182,10 +10182,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0b19acc67fe9015a",
@@ -10204,10 +10204,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "f54a84d7f7f32056",
@@ -10226,10 +10226,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d579cae63ae3535c",
@@ -10248,10 +10248,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "cfd99f9a7efd2c19",
@@ -10270,10 +10270,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "099102eb489ab1e1",
@@ -10292,10 +10292,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "9b1854b879625a0f",
@@ -10314,10 +10314,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0abd69a6c163aa48",
@@ -10336,10 +10336,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "8b10c83a0d58a06d",
@@ -10358,10 +10358,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "79945ee68ab71c2d",
@@ -10380,10 +10380,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "f5db1a95364e1390",
@@ -10402,10 +10402,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c8485f10e5d340a8",
@@ -10424,10 +10424,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "7ef266c0402ddf57",
@@ -10446,10 +10446,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a9bbddbb3f7426b8",
@@ -10468,10 +10468,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d3c65f8c64fbdb59",
@@ -10490,10 +10490,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "3a3b830c9ec7b9ff",
@@ -10512,10 +10512,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "65bd961c222e315a",
@@ -10534,10 +10534,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "1d80001e0914ac95",
@@ -10556,10 +10556,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "29aab202a045a8e9",
@@ -10578,10 +10578,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "e89bd4c1656db465",
@@ -10600,10 +10600,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "144713158479854c",
@@ -10622,10 +10622,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "44489d4cd3c0eb5c",
@@ -10644,10 +10644,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "ac3d80af9e429a61",
@@ -10666,10 +10666,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "cb3771fd495789df",
@@ -10688,10 +10688,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "402c5d3e42df1565",
@@ -10710,10 +10710,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "01eba43828d03b7f",
@@ -10732,10 +10732,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d4c09c2717929829",
@@ -10754,10 +10754,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "301f517d69dca546",
@@ -10776,10 +10776,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "3eae53253074cb5a",
@@ -10798,10 +10798,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "3cd4df4da283c812",
@@ -10820,10 +10820,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "971bf4ce4b4327cb",
@@ -10842,10 +10842,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "611aff8749f9fb77",
@@ -10864,10 +10864,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "9d0ac09a4017f555",
@@ -10886,10 +10886,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "54a5210ddb2e427a",
@@ -10908,10 +10908,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d6546befff5f38fc",
@@ -10930,10 +10930,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "8036bf3a3a29b8e2",
@@ -10952,10 +10952,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "6178db581ad96d59",
@@ -10974,10 +10974,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d018c4554748439f",
@@ -10996,10 +10996,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "7d4f3275f5ff8d82",
@@ -11018,10 +11018,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "634ee693500681e2",
@@ -11040,10 +11040,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0774c1f781293b77",
@@ -11062,10 +11062,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "fdc2b9ae93c23d2c",
@@ -11084,10 +11084,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "cf927cbe8ef1872a",
@@ -11106,10 +11106,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d7b629e136f251db",
@@ -11128,10 +11128,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "f80b6636423df9b0",
@@ -11150,10 +11150,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c992e96f686768a2",
@@ -11172,10 +11172,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "aa8ee6100beae421",
@@ -11194,10 +11194,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "884441f431b6d748",
@@ -11216,10 +11216,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "828f380e861a9c68",
@@ -11238,10 +11238,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "56f02ce230457683",
@@ -11260,10 +11260,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "5603db2789c08906",
@@ -11282,10 +11282,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "10cb4a0eea25f53e",
@@ -11304,10 +11304,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "deb8176a5a00be6b",
@@ -11326,10 +11326,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "ce79e9bd88810772",
@@ -11348,10 +11348,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "30c15fc55f1a9b1e",
@@ -11370,10 +11370,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "cc8353fe2cf4d595",
@@ -11392,10 +11392,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "404b4942e96df49d",
@@ -11414,10 +11414,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "6040200e90d825c6",
@@ -11436,10 +11436,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "e917fcd383d34ecc",
@@ -11458,10 +11458,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0198b75d4671c0cb",
@@ -11480,10 +11480,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c3dad87a64c02bee",
@@ -11502,10 +11502,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "8e8757bf2eca5020",
@@ -11524,10 +11524,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0148eeca9c790d7c",
@@ -11546,10 +11546,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d5e371bbf437fc81",
@@ -11568,10 +11568,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d85c436c0fdc4275",
@@ -11590,10 +11590,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "3bae3a94f7b46089",
@@ -11612,10 +11612,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a78eff3bf060eea2",
@@ -11634,10 +11634,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a571ab36ce1dfaff",
@@ -11656,10 +11656,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "32b93fb3f5788832",
@@ -11678,10 +11678,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "69929ce5dadc5502",
@@ -11700,10 +11700,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "55c38e32ca75505e",
@@ -11722,10 +11722,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c64947c698b69a50",
@@ -11744,13 +11744,13 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "a0907bb28a17014a",
+"id": "b756b3a5a5240c79",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -11758,263 +11758,65 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "MUC",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "63debbbf92aed965",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "c08cdf1093e4a1e9",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "d59554ef6d5e39e3",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "VIE",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "VIE",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "6ad110b791c652de",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "VIE",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "VIE",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "5d1d59a4e0676592",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "VIE",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "VIE",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "5e0a7e2a27f351ca",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "WAW",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "WAW",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "deff3e700866ef13",
+"id": "d5c5820ab11deb59",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "SJC",
 "ret_origin": "SJC",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "bdbc94d31c11918f",
+"id": "4dcb3a6128c70d69",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "OAK",
 "ret_origin": "OAK",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-25_2026-12-14",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "df7bb65560343bf5",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "MUC",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "dbccd32e2a64efa5",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "2bad65749a3c6259",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "527c749ed38be3b9",
+"id": "32c78e03aeeaa354",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12022,21 +11824,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "VIE",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "bb457c5d1fc0d954",
+"id": "69024d432ad6ea0e",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12044,21 +11846,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "VIE",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "18527c88f42d3a61",
+"id": "ab2c0c912a7d36c9",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12066,21 +11868,21 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "VIE",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "7b1ff372ea0a147c",
+"id": "c308d330331dbe74",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12088,131 +11890,131 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "WAW",
+"out_date": "2026-11-27",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "1f8c9844dd921416",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "SJC",
+"ret_origin": "SJC",
+"ret_dest": "WAW",
+"out_date": "2026-11-27",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "2ea88f0fed809775",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "OAK",
+"ret_origin": "OAK",
+"ret_dest": "WAW",
+"out_date": "2026-11-27",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "15b6c711349a7031",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "MUC",
+"dest": "SFO",
+"ret_origin": "SFO",
+"ret_dest": "MUC",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-28_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "69f9985264135cca",
+"id": "237b557b6668da7e",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "SJC",
 "ret_origin": "SJC",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-28_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "3e3329a23847702e",
+"id": "398ce0d65fafffe9",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "OAK",
 "ret_origin": "OAK",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "ff48ae9f27c3f120",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "MUC",
-"out_date": "2026-11-29",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-28_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "19847a75c98d9353",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-11-29",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "4164309f7d2aa494",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-11-29",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "bb36282806e0c84a",
+"id": "ae754ef24188710e",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12220,21 +12022,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "VIE",
-"out_date": "2026-11-29",
+"out_date": "2026-11-28",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-28_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "1062cac63de484b4",
+"id": "f0e4533fe2d2d3dd",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12242,21 +12044,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "VIE",
-"out_date": "2026-11-29",
+"out_date": "2026-11-28",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-28_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "ac52c43ba30c223f",
+"id": "e975a7973425b0fa",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12264,21 +12066,21 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "VIE",
-"out_date": "2026-11-29",
+"out_date": "2026-11-28",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-28_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "45dd72625ac04c96",
+"id": "5786694feae6d9ab",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12286,131 +12088,131 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "WAW",
+"out_date": "2026-11-29",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-28_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "05f8dc704e3017d6",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "SJC",
+"ret_origin": "SJC",
+"ret_dest": "WAW",
+"out_date": "2026-11-29",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-28_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "16ff85411da4854c",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "OAK",
+"ret_origin": "OAK",
+"ret_dest": "WAW",
+"out_date": "2026-11-29",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-28_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "c6497dc36238cda6",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "MUC",
+"dest": "SFO",
+"ret_origin": "SFO",
+"ret_dest": "MUC",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-30_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "efa9765f9451a716",
+"id": "6aee395b1b867e7a",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "SJC",
 "ret_origin": "SJC",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-30_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "50f9eef6b8ce57b9",
+"id": "8a45407344864fd4",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "OAK",
 "ret_origin": "OAK",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
-"pair_key": "2026-11-29_2026-12-17",
+"pair_key": "2026-11-30_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "cc11f6b3800c6177",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "MUC",
-"out_date": "2026-12-01",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "f1e0d8e6da5d09b1",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-12-01",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "ec7a1eed14134b3e",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-12-01",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "7bdd454327f6456d",
+"id": "2ff21c264be23bb1",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12418,21 +12220,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "VIE",
-"out_date": "2026-12-01",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "03c226fdb1bb71b4",
+"id": "83c8ef23c860d690",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12440,21 +12242,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "VIE",
-"out_date": "2026-12-01",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "e4898df733fc1433",
+"id": "48411c8afae5a0ae",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12462,21 +12264,21 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "VIE",
-"out_date": "2026-12-01",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "95edd338493ef6dc",
+"id": "b14b56dadcb718d0",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12484,131 +12286,131 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "WAW",
+"out_date": "2026-12-01",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "d6ebb0d1d5123b11",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "SJC",
+"ret_origin": "SJC",
+"ret_dest": "WAW",
+"out_date": "2026-12-01",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "81506023a4eeaae4",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "OAK",
+"ret_origin": "OAK",
+"ret_dest": "WAW",
+"out_date": "2026-12-01",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "8bf89da01552e50c",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "MUC",
+"dest": "SFO",
+"ret_origin": "SFO",
+"ret_dest": "MUC",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
+"pair_key": "2026-12-02_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "2891543ef6a69fd5",
+"id": "7dc8e46131b8f176",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "SJC",
 "ret_origin": "SJC",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
+"pair_key": "2026-12-02_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "09b7bf34b5788a6a",
+"id": "66764e3860a9b1c6",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "OAK",
 "ret_origin": "OAK",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-01_2026-12-20",
+"pair_key": "2026-12-02_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "0d667ec9d5bafd9d",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "MUC",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "7691092b74fbf31b",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "4eea0a8a64cadc54",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "4be9c4fdfbdcd6ac",
+"id": "25e28eb9a2cb5007",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12616,21 +12418,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "VIE",
-"out_date": "2026-12-03",
+"out_date": "2026-12-02",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
+"pair_key": "2026-12-02_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "f22402d83294eea8",
+"id": "a712623089cd2680",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12638,21 +12440,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "VIE",
-"out_date": "2026-12-03",
+"out_date": "2026-12-02",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
+"pair_key": "2026-12-02_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "252b5cf65cd8c776",
+"id": "f2609dfd7a347dca",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12660,21 +12462,21 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "VIE",
-"out_date": "2026-12-03",
+"out_date": "2026-12-02",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
+"pair_key": "2026-12-02_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "4a6de1503c55697e",
+"id": "4b1e0c8a23e291c3",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12682,131 +12484,131 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "WAW",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-02_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "be075ac496ddfa99",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "SJC",
+"ret_origin": "SJC",
+"ret_dest": "WAW",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-02_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "e3db3e6e1ff327c0",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "OAK",
+"ret_origin": "OAK",
+"ret_dest": "WAW",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-02_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "95f71d8808e9e4af",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "MUC",
+"dest": "SFO",
+"ret_origin": "SFO",
+"ret_dest": "MUC",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
+"pair_key": "2026-12-04_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "c31b07949fe1274c",
+"id": "980ec50b583aaeb8",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "SJC",
 "ret_origin": "SJC",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
+"pair_key": "2026-12-04_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "d7cf60e727ac3e8e",
+"id": "2575acae01381ba5",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "OAK",
 "ret_origin": "OAK",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
+"pair_key": "2026-12-04_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "e2e2ece209b4baea",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "MUC",
-"out_date": "2026-12-05",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "4925929f9a1daafa",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-12-05",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "6b8274c99354155d",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-12-05",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "6296efee71ea4ca4",
+"id": "6e63e145c0c2b30e",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12814,21 +12616,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "VIE",
-"out_date": "2026-12-05",
+"out_date": "2026-12-04",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
+"pair_key": "2026-12-04_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "bef285d935bab2d6",
+"id": "bff6f94bc2579483",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12836,21 +12638,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "VIE",
-"out_date": "2026-12-05",
+"out_date": "2026-12-04",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
+"pair_key": "2026-12-04_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "fd33497b21f2d764",
+"id": "67768a78e0593474",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12858,21 +12660,21 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "VIE",
-"out_date": "2026-12-05",
+"out_date": "2026-12-04",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
+"pair_key": "2026-12-04_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "5a238c86ae3acff1",
+"id": "3faecf23c761d822",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -12880,131 +12682,131 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "WAW",
+"out_date": "2026-12-05",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-04_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "3460c03e2b16fbb0",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "SJC",
+"ret_origin": "SJC",
+"ret_dest": "WAW",
+"out_date": "2026-12-05",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-04_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "dd429f79c8d7fc50",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "WAW",
+"dest": "OAK",
+"ret_origin": "OAK",
+"ret_dest": "WAW",
+"out_date": "2026-12-05",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-04_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "4038671be0b3ee58",
+"stage": "A",
+"group": "sfo_sjc_oak",
+"kind": "roundtrip",
+"origin": "MUC",
+"dest": "SFO",
+"ret_origin": "SFO",
+"ret_dest": "MUC",
 "out_date": "2026-12-06",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "9ed576481bdc1d13",
+"id": "4663d917ceeb8afd",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "SJC",
 "ret_origin": "SJC",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-12-06",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "45bd082fd00d17ef",
+"id": "7fff0e47dfaac4ed",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
-"origin": "WAW",
+"origin": "MUC",
 "dest": "OAK",
 "ret_origin": "OAK",
-"ret_dest": "WAW",
+"ret_dest": "MUC",
 "out_date": "2026-12-06",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-05_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "4dffdc95087a6747",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SFO",
-"ret_origin": "SFO",
-"ret_dest": "MUC",
-"out_date": "2026-12-07",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "b326a4d3cdec455f",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "SJC",
-"ret_origin": "SJC",
-"ret_dest": "MUC",
-"out_date": "2026-12-07",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "2d9a80930a02d3cf",
-"stage": "A",
-"group": "sfo_sjc_oak",
-"kind": "roundtrip",
-"origin": "MUC",
-"dest": "OAK",
-"ret_origin": "OAK",
-"ret_dest": "MUC",
-"out_date": "2026-12-07",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "skipped",
-"source_used": null,
-"n_offers": 0,
-"error": "no source available (circuit breaker open)"
-},
-{
-"id": "d97bef1df54a4f70",
+"id": "f31c9aea2d5d57f1",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -13012,21 +12814,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "VIE",
-"out_date": "2026-12-07",
+"out_date": "2026-12-06",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "c38c95a7c35aaa7e",
+"id": "230605290b24bb39",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -13034,21 +12836,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "VIE",
-"out_date": "2026-12-07",
+"out_date": "2026-12-06",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "f9177300bca0fad8",
+"id": "d295e60d57466e92",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -13056,21 +12858,21 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "VIE",
-"out_date": "2026-12-07",
+"out_date": "2026-12-06",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "3ab8301f4ac18f47",
+"id": "2e3fcaa8425dc412",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -13078,21 +12880,21 @@
 "dest": "SFO",
 "ret_origin": "SFO",
 "ret_dest": "WAW",
-"out_date": "2026-12-08",
+"out_date": "2026-12-07",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "b3b05429d36d78f8",
+"id": "cacca215ccf8a3f5",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -13100,21 +12902,21 @@
 "dest": "SJC",
 "ret_origin": "SJC",
 "ret_dest": "WAW",
-"out_date": "2026-12-08",
+"out_date": "2026-12-07",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
-"id": "8b751cbe67be8c67",
+"id": "1131b43419f9ca6d",
 "stage": "A",
 "group": "sfo_sjc_oak",
 "kind": "roundtrip",
@@ -13122,18 +12924,18 @@
 "dest": "OAK",
 "ret_origin": "OAK",
 "ret_dest": "WAW",
-"out_date": "2026-12-08",
+"out_date": "2026-12-07",
 "ret_date": "2026-12-19",
-"pair_key": "2026-12-07_2026-12-20",
+"pair_key": "2026-12-06_2026-12-20",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d079c2d29bad1124",
@@ -13152,10 +12954,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "d7ad1c0fc37e41b0",
@@ -13174,10 +12976,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "3bc6c1f08bd5466f",
@@ -13196,10 +12998,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "e494e1779ff56d89",
@@ -13218,10 +13020,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "be5f3a4dbd9f1bda",
@@ -13240,10 +13042,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "61e0fd4ad7f87d18",
@@ -13262,10 +13064,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a30ff7a278ac71f7",
@@ -13284,10 +13086,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c51534d4345391b4",
@@ -13306,10 +13108,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0650e190b43e7540",
@@ -13328,10 +13130,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "9fd0125b04142b85",
@@ -13350,10 +13152,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "43e14abf115f04e4",
@@ -13372,10 +13174,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "9ff5aff39efcc1c3",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-11-27",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-27_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "77da4d4fa7a1b0e4",
@@ -13394,10 +13218,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0f0b3ad40ca44660",
@@ -13416,10 +13240,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "87b33a6785232a77",
@@ -13438,10 +13262,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "c9ebd8280881226a",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-11-28",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-28_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "2950a53c5f9e7ba5",
@@ -13460,10 +13306,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "a39a94fd735fd7b4",
@@ -13482,10 +13328,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "ac0f41b964554bb1",
@@ -13504,10 +13350,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "1f1b59833df58aef",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-11-29",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-29_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "4fb3a4b3e2ce987f",
@@ -13526,10 +13394,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "025b8ad81b935629",
@@ -13548,10 +13416,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "2880fd02fd22cf97",
@@ -13570,10 +13438,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "a8a8dd32302a4712",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-16",
+"pair_key": "2026-11-30_2026-12-17",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "35706b70efe2d639",
@@ -13592,10 +13482,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "ea28f1820f637f88",
@@ -13614,10 +13504,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "91cd8f640c8e1694",
@@ -13636,10 +13526,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "25796e4de088de05",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-12-01",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-01_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "410544838f099742",
@@ -13658,10 +13570,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "5f4a0a2d6d4f5c19",
@@ -13680,10 +13592,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "67c120f564ae53ef",
@@ -13702,10 +13614,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "1fb2a829d33e7796",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-12-02",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-02_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "090ab6ad1b38637e",
@@ -13724,10 +13658,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "7618f30fcb8afe1f",
@@ -13746,10 +13680,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "6592b4b4c3362e68",
@@ -13768,10 +13702,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "d154323eff9f22cc",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-03_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "4234fe9452add9a8",
@@ -13790,10 +13746,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "b36b186c9ac414f1",
@@ -13812,10 +13768,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "03ab333fca8e54aa",
@@ -13834,10 +13790,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "af50d9e6aa66835f",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-12-04",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-04_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "9cd0e52bd9654456",
@@ -13856,10 +13834,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "c9b8834f07c46f7b",
@@ -13878,10 +13856,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "553618fca344be02",
@@ -13900,10 +13878,32 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
+},
+{
+"id": "a3e2090e6f33f9be",
+"stage": "A",
+"group": "tier3",
+"kind": "roundtrip",
+"origin": "WRO",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "WRO",
+"out_date": "2026-12-05",
+"ret_date": "2026-12-19",
+"pair_key": "2026-12-05_2026-12-20",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
 },
 {
 "id": "d2f66e8709c8f50e",
@@ -13922,10 +13922,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "b446b908089d6e44",
@@ -13944,10 +13944,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "745712f967d13eab",
@@ -13966,10 +13966,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "3bcb176733a3c3a9",
@@ -13988,10 +13988,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0163cff0270d0f2f",
@@ -14010,10 +14010,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 },
 {
 "id": "0a7839128220c545",
@@ -14032,10 +14032,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": null
 }
 ]
 }
