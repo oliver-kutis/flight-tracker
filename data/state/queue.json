@@ -43,7 +43,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "1bf6d68f1350e834",
@@ -65,7 +65,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "355a9fb83f971d4d",
@@ -87,7 +87,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "08e44e306045e26d",
@@ -109,7 +109,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "bd92294e10e1210e",
@@ -131,7 +131,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "6be9a8b7954da8dc",
@@ -153,7 +153,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: JSONDecodeError: Extra data: line 1 column 234 (char 233) @ decode:341 <- loads:346 <- page_payload:45"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "47b692f6e17096e7",
@@ -855,9 +855,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "6d0f45e1933fb178",
@@ -2945,9 +2945,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "94cdff298ddfd882",
@@ -5717,9 +5717,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "af00eb0817ba3978",
@@ -6333,9 +6333,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "691f14fbdf0cc387",
@@ -6795,9 +6795,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "10d4f246ddb4ca41",
@@ -7147,9 +7147,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "69f6256a4bb3d3db",
@@ -7367,9 +7367,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "8e52e39deb55bc0a",
@@ -7389,9 +7389,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "searchapi",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "39951779f1709f17",
@@ -7411,9 +7411,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "searchapi",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "010613af0bb2eaf7",
@@ -7433,9 +7433,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "searchapi",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "f1e36c92d7ddf470",
@@ -7455,9 +7455,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "searchapi",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "473792f16a8bd67b",
@@ -7477,9 +7477,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "searchapi",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "633b064f678cd1f4",
@@ -7499,9 +7499,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "searchapi",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: You have used all of the searches for the month. Please upgrade your plan on SearchApi.io."
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "7a54501835066066",
@@ -7520,10 +7520,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "36fa00e59b6d8ba1",
@@ -7542,10 +7542,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "4ee84e56aa00fc63",
@@ -7564,10 +7564,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "e214f793a89217e9",
@@ -7586,10 +7586,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "f2b25dae214436a0",
@@ -7608,10 +7608,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "d43db3a28f7690eb",
@@ -7630,8 +7630,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7652,8 +7652,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7674,8 +7674,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7696,8 +7696,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7718,8 +7718,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7740,8 +7740,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7762,8 +7762,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7784,8 +7784,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7806,8 +7806,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7828,8 +7828,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7850,8 +7850,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7872,8 +7872,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7894,8 +7894,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7916,8 +7916,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7938,8 +7938,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7960,8 +7960,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -7982,8 +7982,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8004,8 +8004,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8026,10 +8026,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "f2a21da31bfd313b",
@@ -8048,8 +8048,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8070,8 +8070,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8092,8 +8092,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8114,8 +8114,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8136,8 +8136,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8158,8 +8158,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8180,8 +8180,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8202,8 +8202,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8224,8 +8224,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8246,8 +8246,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8268,8 +8268,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8290,8 +8290,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8312,8 +8312,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8334,8 +8334,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8356,8 +8356,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8378,8 +8378,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8400,8 +8400,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8422,8 +8422,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8444,8 +8444,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8466,8 +8466,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8488,8 +8488,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8510,8 +8510,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8532,8 +8532,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8554,8 +8554,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8576,8 +8576,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8598,8 +8598,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8620,8 +8620,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8642,8 +8642,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8664,10 +8664,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "5e1dd56d0d0d992e",
@@ -8686,8 +8686,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8708,8 +8708,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8730,8 +8730,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8752,8 +8752,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8774,8 +8774,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8796,8 +8796,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8818,8 +8818,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8840,8 +8840,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8862,8 +8862,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8884,8 +8884,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8906,8 +8906,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8928,8 +8928,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8950,8 +8950,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -8972,10 +8972,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "b7473229549d94d2",
@@ -8994,10 +8994,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "6c0a7ffb9cb89a38",
@@ -9016,8 +9016,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9038,8 +9038,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9060,8 +9060,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9082,8 +9082,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9104,8 +9104,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9126,8 +9126,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9148,8 +9148,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9170,8 +9170,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9192,8 +9192,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9214,8 +9214,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9236,8 +9236,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9258,8 +9258,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9280,8 +9280,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9302,8 +9302,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9324,8 +9324,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9346,8 +9346,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9368,8 +9368,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9390,8 +9390,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9412,8 +9412,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9434,10 +9434,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "5df1c09e3e5f6157",
@@ -9456,8 +9456,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9478,8 +9478,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9500,8 +9500,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9522,8 +9522,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9544,8 +9544,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9566,8 +9566,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9588,8 +9588,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9610,8 +9610,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9632,8 +9632,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9654,8 +9654,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9676,8 +9676,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9698,8 +9698,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9720,8 +9720,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9742,8 +9742,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9764,8 +9764,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9786,8 +9786,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9808,8 +9808,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9830,8 +9830,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9852,8 +9852,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9874,8 +9874,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9896,8 +9896,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9918,8 +9918,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9940,8 +9940,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -9962,10 +9962,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "bf704405893d3708",
@@ -9984,8 +9984,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -10006,8 +10006,8 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "done",
+"source_used": "fast_flights",
 "n_offers": 0,
 "error": "no source available (circuit breaker open)"
 },
@@ -10028,10 +10028,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "skipped",
-"source_used": null,
+"status": "failed",
+"source_used": "fast_flights",
 "n_offers": 0,
-"error": "no source available (circuit breaker open)"
+"error": "error: no ds:1 data in page (layout changed or blocked)"
 },
 {
 "id": "540d50ef09903251",
