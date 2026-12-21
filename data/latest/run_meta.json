@@ -1,9 +1,9 @@
 {
  "schema_version": "1.0.0",
- "run_id": "2026-12-20-0ef11d",
- "date": "2026-12-20",
- "started_at_utc": "2026-12-20T12:57:08Z",
- "finished_at_utc": "2026-12-20T15:13:14Z",
+ "run_id": "2026-12-21-b18a06",
+ "date": "2026-12-21",
+ "started_at_utc": "2026-12-21T16:24:20Z",
+ "finished_at_utc": "2026-12-21T19:20:20Z",
  "stages_run": [
   "canary",
   "A",
@@ -13,24 +13,24 @@
  ],
  "dry_run": false,
  "plan": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "budget": 950,
   "date_pairs": 67,
   "longest_pairs": 13,
   "stage_a_full": {
    "A:tier1": 402,
-   "A:tier2": 138,
-   "A:sfo_sjc_oak": 63,
+   "A:tier2": 132,
+   "A:sfo_sjc_oak": 54,
    "A:tier3": 104
   },
   "stage_a_after_shedding": {
    "A:tier1": 402,
-   "A:tier2": 138,
-   "A:sfo_sjc_oak": 63,
-   "A:tier3": 35
+   "A:tier2": 132,
+   "A:sfo_sjc_oak": 54,
+   "A:tier3": 50
   },
   "shed": {
-   "tier3": 69
+   "tier3": 54
   },
   "already_done_today": 0,
   "reserved_dynamic": {
@@ -50,15 +50,15 @@
  },
  "requests": {
   "free_budget": 950,
-  "free_used": 821,
+  "free_used": 757,
   "by_source_and_stage": {
    "fast_flights": {
     "canary": 1,
-    "A": 753
+    "A": 699
    },
    "fast_flights_fork": {
     "canary": 1,
-    "A": 66
+    "A": 56
    },
    "serpapi": {
     "canary": 1
@@ -66,11 +66,11 @@
   },
   "outcomes_by_source": {
    "fast_flights": {
-    "empty": 636,
-    "error": 118
+    "empty": 527,
+    "error": 173
    },
    "fast_flights_fork": {
-    "error": 67
+    "error": 57
    },
    "serpapi": {
     "error": 1
@@ -78,16 +78,18 @@
   }
  },
  "queries": {
-  "planned": 638,
-  "succeeded": 569,
-  "success_rate": 0.892,
-  "runtime_min": 136.1,
+  "planned": 534,
+  "succeeded": 470,
+  "success_rate": 0.88,
+  "runtime_min": 176.0,
   "runtime_limit_hit": false,
-  "skipped": {}
+  "skipped": {
+   "no source available (circuit breaker open)": 104
+  }
  },
  "sources_used_for_results": {
-  "fast_flights_fork": 66,
-  "fast_flights": 572
+  "fast_flights_fork": 56,
+  "fast_flights": 478
  },
  "source_chain": [
   "fast_flights",
@@ -96,10 +98,11 @@
   "serpapi"
  ],
  "degraded": {
-  "fast_flights": "canary failed on fast_flights (fast_flights_fork: error truncated: page empty, follow-up results refused)",
+  "fast_flights": "circuit breaker open after 8 failures",
   "fast_flights_fork": "circuit breaker open after 8 failures"
  },
  "circuit_breakers_open": [
+  "fast_flights",
   "fast_flights_fork"
  ],
  "capability_report": {
@@ -178,7 +181,7 @@
    "used": {
     "hourly_cap": 0,
     "daily_cap": 1,
-    "monthly_cap": 52
+    "monthly_cap": 53
    },
    "caps": {
     "daily_cap": 8,
@@ -189,9 +192,9 @@
  },
  "fx": {
   "source": "cnb",
-  "fx_date": "2026-12-18",
-  "eur_czk": 24.5,
-  "usd_czk": 22.878,
+  "fx_date": "2026-12-21",
+  "eur_czk": 24.49,
+  "usd_czk": 22.875,
   "error": null
  },
  "errors": [
@@ -203,7 +206,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "d9436ff6e61173ed",
@@ -213,7 +216,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "1bf6d68f1350e834",
@@ -223,7 +226,7 @@
    "dates": "2026-11-25/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "355a9fb83f971d4d",
@@ -243,7 +246,7 @@
    "dates": "2026-11-26/2026-12-13",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "bd92294e10e1210e",
@@ -393,7 +396,7 @@
    "dates": "2026-11-28/2026-12-16",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
+   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
    "task": "1ea4e114b8dc7b31",
@@ -403,7 +406,7 @@
    "dates": "2026-11-28/2026-12-16",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
+   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
    "task": "1007a6aaa65767f8",
@@ -413,7 +416,7 @@
    "dates": "2026-11-28/2026-12-16",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
+   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
    "task": "d3e7d300b495bb0a",
@@ -493,7 +496,7 @@
    "dates": "2026-11-30/2026-12-16",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
+   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
    "task": "fc3c9e8ec7a0306f",
@@ -503,7 +506,7 @@
    "dates": "2026-11-30/2026-12-16",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "080bb9f680ee1e35",
@@ -523,7 +526,7 @@
    "dates": "2026-11-30/2026-12-16",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "99defe4f06e948c7",
@@ -643,7 +646,7 @@
    "dates": "2026-12-02/2026-12-19",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
+   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
    "task": "b0eaeebaf6d9aa4c",
@@ -663,7 +666,7 @@
    "dates": "2026-12-03/2026-12-19",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+   "error": "truncated: page empty, follow-up results refused"
   },
   {
    "task": "27fcb7f37716ede4",
@@ -743,7 +746,7 @@
    "dates": "2026-12-04/2026-12-19",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
+   "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
    "task": "63a4d91fe88044ab",
@@ -753,140 +756,90 @@
    "dates": "2026-12-04/2026-12-19",
    "source": "fast_flights_fork",
    "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "476fe095357734e2",
-   "stage": "A",
-   "group": "tier1",
-   "route": "VIE-SAN/SAN-VIE",
-   "dates": "2026-12-04/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "7278a1ecefa330e2",
-   "stage": "A",
-   "group": "tier1",
-   "route": "VIE-LAX/LAX-VIE",
-   "dates": "2026-12-04/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "e3e5fdc59fc356bf",
-   "stage": "A",
-   "group": "tier1",
-   "route": "WAW-SAN/SAN-WAW",
-   "dates": "2026-12-05/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "d6df4e35633dfeac",
-   "stage": "A",
-   "group": "tier1",
-   "route": "WAW-LAX/LAX-WAW",
-   "dates": "2026-12-05/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "cd6a1de56512289c",
-   "stage": "A",
-   "group": "tier1",
-   "route": "MUC-SAN/SAN-MUC",
-   "dates": "2026-12-05/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "d7c7d6efed354eff",
-   "stage": "A",
-   "group": "tier1",
-   "route": "MUC-LAX/LAX-MUC",
-   "dates": "2026-12-05/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "f6e899acde46f740",
-   "stage": "A",
-   "group": "tier1",
-   "route": "VIE-SAN/SAN-VIE",
-   "dates": "2026-12-05/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "9bc9f7089f334052",
-   "stage": "A",
-   "group": "tier1",
-   "route": "VIE-LAX/LAX-VIE",
-   "dates": "2026-12-05/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "2016ef6dc42f5071",
-   "stage": "A",
-   "group": "tier1",
-   "route": "WAW-SAN/SAN-WAW",
-   "dates": "2026-12-06/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
-   "error": "truncated: page empty, follow-up results refused"
-  },
-  {
-   "task": "9a4432fdff328cb3",
-   "stage": "A",
-   "group": "tier1",
-   "route": "WAW-LAX/LAX-WAW",
-   "dates": "2026-12-06/2026-12-19",
-   "source": "fast_flights_fork",
-   "status": "error",
    "error": "RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
   },
   {
-   "task": "e2609a7e4479f6c4",
+   "task": "a8e1d741c4935a8f",
    "stage": "A",
    "group": "tier1",
-   "route": "VIE-LAX/LAX-VIE",
-   "dates": "2026-11-25/2026-12-10",
+   "route": "MUC-LAX/LAX-MUC",
+   "dates": "2026-12-01/2026-12-14",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   },
   {
-   "task": "2cd95183ef47ac32",
+   "task": "4afa18b4c174dde4",
+   "stage": "A",
+   "group": "tier1",
+   "route": "MUC-LAX/LAX-MUC",
+   "dates": "2026-12-03/2026-12-18",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "59496f804cd827b8",
+   "stage": "A",
+   "group": "tier2",
+   "route": "BUD-LAX/LAX-BUD",
+   "dates": "2026-11-25/2026-12-11",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "46fd30b5aa690b2a",
    "stage": "A",
    "group": "tier2",
    "route": "BUD-SAN/SAN-BUD",
-   "dates": "2026-12-01/2026-12-16",
+   "dates": "2026-11-27/2026-12-14",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   },
   {
-   "task": "6ad110b791c652de",
+   "task": "9b1854b879625a0f",
    "stage": "A",
-   "group": "sfo_sjc_oak",
-   "route": "VIE-SJC/SJC-VIE",
-   "dates": "2026-11-25/2026-12-13",
+   "group": "tier2",
+   "route": "PRG-SAN/SAN-PRG",
+   "dates": "2026-11-30/2026-12-12",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "0abd69a6c163aa48",
+   "stage": "A",
+   "group": "tier2",
+   "route": "PRG-LAX/LAX-PRG",
+   "dates": "2026-11-30/2026-12-12",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "3cd4df4da283c812",
+   "stage": "A",
+   "group": "tier2",
+   "route": "BTS-LAX/LAX-BTS",
+   "dates": "2026-12-01/2026-12-17",
+   "source": "fast_flights",
+   "status": "error",
+   "error": "no ds:1 data in page (layout changed or blocked)"
+  },
+  {
+   "task": "c64947c698b69a50",
+   "stage": "A",
+   "group": "tier2",
+   "route": "BTS-LAX/LAX-BTS",
+   "dates": "2026-12-06/2026-12-18",
    "source": "fast_flights",
    "status": "error",
    "error": "no ds:1 data in page (layout changed or blocked)"
   }
  ],
- "errors_total": 69,
+ "errors_total": 64,
  "issues": {
   "issue": "ok"
  },
