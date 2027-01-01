@@ -1,5 +1,5 @@
 {
-"date": "2026-12-31",
+"date": "2027-01-01",
 "tasks": [
 {
 "id": "2b2e753f3903bafb",
@@ -109,7 +109,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "bd92294e10e1210e",
@@ -131,7 +131,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "6be9a8b7954da8dc",
@@ -219,7 +219,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "79bb27022498559c",
@@ -263,7 +263,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "6d3a1bf04666f6ad",
@@ -395,7 +395,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: truncated: page empty, follow-up results refused"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "2444af8dd13a1545",
@@ -505,7 +505,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "21eee9f4daf60c44",
@@ -681,7 +681,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: truncated: page empty, follow-up results refused"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "080bb9f680ee1e35",
@@ -725,7 +725,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: truncated: page empty, follow-up results refused"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "99defe4f06e948c7",
@@ -943,9 +943,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "16e73857acc80abb",
@@ -989,7 +989,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: truncated: page empty, follow-up results refused"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "b0eaeebaf6d9aa4c",
@@ -1077,7 +1077,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "eaa82aa32481628b",
@@ -1099,7 +1099,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "57c407368e9a47b8",
@@ -1165,7 +1165,7 @@
 "status": "failed",
 "source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "6a355f258c7c9269",
@@ -1184,10 +1184,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "aac1e5bcc0f0610e",
@@ -1206,10 +1206,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "63a4d91fe88044ab",
@@ -1228,10 +1228,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "476fe095357734e2",
@@ -1250,10 +1250,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "7278a1ecefa330e2",
@@ -1272,10 +1272,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "e3e5fdc59fc356bf",
@@ -1294,10 +1294,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "d6df4e35633dfeac",
@@ -1316,10 +1316,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "cd6a1de56512289c",
@@ -1338,10 +1338,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "d7c7d6efed354eff",
@@ -1360,10 +1360,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "f6e899acde46f740",
@@ -1382,10 +1382,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "9bc9f7089f334052",
@@ -1404,10 +1404,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "2016ef6dc42f5071",
@@ -1426,10 +1426,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "9a4432fdff328cb3",
@@ -1448,10 +1448,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "5ae493facc33dacf",
@@ -1470,10 +1470,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "626a95cf1afff473",
@@ -1492,10 +1492,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "0c7c07cab54b9ff5",
@@ -1514,10 +1514,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "1363993118c014fc",
@@ -1536,10 +1536,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "5b3c3d0016aabad6",
@@ -1558,10 +1558,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "e9ce5ab8d73efe68",
@@ -1580,10 +1580,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "41da5e2e0989d8e1",
@@ -1602,10 +1602,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "cd12d365e6769631",
@@ -1624,10 +1624,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "b374372aa66ba735",
@@ -1646,10 +1646,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "98137f7475d70df4",
@@ -1669,9 +1669,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "c5867fda665d5956",
@@ -1690,10 +1690,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "7cbe468d979c7005",
@@ -1712,10 +1712,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "e4d24f1dae92c001",
@@ -1734,10 +1734,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "e8b7cee7b3754c8f",
@@ -1756,10 +1756,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "38f05e9c2ed55dc9",
@@ -1778,10 +1778,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "7fc5f73316aeb1ad",
@@ -1800,10 +1800,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "0e33728c26f0536f",
@@ -1823,9 +1823,9 @@
 "exclude_basic_economy": false
 },
 "status": "failed",
-"source_used": "fast_flights",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "70168a57d6e8c006",
@@ -1844,10 +1844,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "dfdd9b83ae3877cb",
@@ -1866,10 +1866,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "77e1b683e344f378",
@@ -1888,10 +1888,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: truncated: page empty, follow-up results refused"
 },
 {
 "id": "cb63450946487913",
@@ -1910,10 +1910,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "done",
-"source_used": "fast_flights",
+"status": "failed",
+"source_used": "fast_flights_fork",
 "n_offers": 0,
-"error": null
+"error": "error: RuntimeError: no ds:1 data in page @ page_payload:44 <- get_flights:75 <- main:81"
 },
 {
 "id": "7a5e3bb0161a4a25",
@@ -4836,10 +4836,10 @@
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
 "id": "3b6ac68f8d5b06ec",
@@ -8846,799 +8846,7 @@
 "error": null
 },
 {
-"id": "92db796ffc68cc4a",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "PRG",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "b438e75608b10f24",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "PRG",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "a6eb57f0fb2f1b98",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BUD",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "1cc4f8a54d7d4ec0",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BUD",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "3d261b590a801a0a",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BTS",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "3185e6188d4b98b5",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BTS",
-"out_date": "2026-11-27",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-27_2026-12-16",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "b7473229549d94d2",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "PRG",
-"out_date": "2026-11-30",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-30_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "6c0a7ffb9cb89a38",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "PRG",
-"out_date": "2026-11-30",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-30_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "36550cb2878511f2",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BUD",
-"out_date": "2026-11-30",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-30_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "5471c355e5f02632",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BUD",
-"out_date": "2026-11-30",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-30_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "41c3edd72ed1e844",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BTS",
-"out_date": "2026-11-30",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-30_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "bb0c01d4a8733e3f",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BTS",
-"out_date": "2026-11-30",
-"ret_date": "2026-12-16",
-"pair_key": "2026-11-30_2026-12-17",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "4547559aac40931f",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "PRG",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "2d7a58e3d7322570",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "PRG",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "2143b5cabfd4fd6e",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BUD",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "83327f7d9dfc853f",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BUD",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "2399e408c977b966",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BTS",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "2a54f627c76fad44",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BTS",
-"out_date": "2026-12-03",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-03_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "a43b385ed606809e",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "PRG",
-"out_date": "2026-12-06",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-06_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "0b916a7619614f3a",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "PRG",
-"out_date": "2026-12-06",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-06_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "bad2a5487e605ef5",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BUD",
-"out_date": "2026-12-06",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-06_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "905fa68c22ce6711",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BUD",
-"out_date": "2026-12-06",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-06_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "54964da9e4b37e9c",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BTS",
-"out_date": "2026-12-06",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-06_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "f556a980e3b14ce0",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BTS",
-"out_date": "2026-12-06",
-"ret_date": "2026-12-19",
-"pair_key": "2026-12-06_2026-12-20",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "e0c13552ff1b2b12",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "PRG",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-25_2026-12-10",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "11f7322515b37f36",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "PRG",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-25_2026-12-10",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "815bde47574fb54b",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BUD",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-25_2026-12-10",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "5df1c09e3e5f6157",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BUD",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-25_2026-12-10",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "62fa53f30a8452e1",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BTS",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-25_2026-12-10",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "fca7d9d4cbf43ed8",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BTS",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-25_2026-12-10",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "af86a6f9a77ae370",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "PRG",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-25_2026-12-13",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "f662637b820f679c",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "PRG",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "PRG",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-25_2026-12-13",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "758002e7f1181e41",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BUD",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-25_2026-12-13",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "ab85611e84807041",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BUD",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BUD",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-25_2026-12-13",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "f2a174cc2f9f876f",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "SAN",
-"ret_origin": "SAN",
-"ret_dest": "BTS",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-25_2026-12-13",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "failed",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
-},
-{
-"id": "4adfabae407c7cb3",
-"stage": "A",
-"group": "tier2",
-"kind": "roundtrip",
-"origin": "BTS",
-"dest": "LAX",
-"ret_origin": "LAX",
-"ret_dest": "BTS",
-"out_date": "2026-11-25",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-25_2026-12-13",
-"opts": {
-"checked_bags": 1,
-"hide_separate_and_self_transfer": true,
-"exclude_basic_economy": false
-},
-"status": "done",
-"source_used": "fast_flights",
-"n_offers": 0,
-"error": null
-},
-{
-"id": "b003237a1aa53295",
+"id": "46928f0d9b3005e4",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9647,8 +8855,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-26_2026-12-10",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9660,7 +8868,7 @@
 "error": null
 },
 {
-"id": "773993dd2d42a202",
+"id": "d076fa612eee7265",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9669,8 +8877,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-26_2026-12-10",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9682,7 +8890,7 @@
 "error": null
 },
 {
-"id": "3541e2433dc8792d",
+"id": "88ecd25f06447efd",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9691,8 +8899,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-26_2026-12-10",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9704,7 +8912,7 @@
 "error": null
 },
 {
-"id": "1b13f9ee0e858e29",
+"id": "8de52e36b936444f",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9713,8 +8921,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-26_2026-12-10",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9726,7 +8934,7 @@
 "error": null
 },
 {
-"id": "0e0a47a13a100451",
+"id": "51cb0fa7b0c3db4d",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9735,8 +8943,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-26_2026-12-10",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9748,7 +8956,7 @@
 "error": null
 },
 {
-"id": "55fd76c5ef402a1d",
+"id": "e0512a2d62867970",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9757,20 +8965,284 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-26_2026-12-10",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-26_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
 "exclude_basic_economy": false
 },
-"status": "failed",
+"status": "done",
 "source_used": "fast_flights",
 "n_offers": 0,
-"error": "error: no ds:1 data in page (layout changed or blocked)"
+"error": null
 },
 {
-"id": "db77da9d1c7456b4",
+"id": "e80a48c78f3b30ba",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "PRG",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-25_2026-12-09",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "f702410655b5a801",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "PRG",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-25_2026-12-09",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "43b37999d16acbe7",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BUD",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-25_2026-12-09",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "87ba801987d79d2f",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BUD",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-25_2026-12-09",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "004ef74b4806abe1",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BTS",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-25_2026-12-09",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "46d84fe4235f40b2",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BTS",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-25_2026-12-09",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "b0c94d4879828a70",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "PRG",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-25_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "69bd31d0b8b0d15d",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "PRG",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-25_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "271528014a4a4240",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BUD",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-25_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "59496f804cd827b8",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BUD",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-25_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "6bed1d5a5ae2481f",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BTS",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-25_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "a74a959b59dcfa90",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BTS",
+"out_date": "2026-11-25",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-25_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "a51e519c39fd4aae",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9779,8 +9251,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-26_2026-12-13",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-26_2026-12-09",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9792,7 +9264,7 @@
 "error": null
 },
 {
-"id": "c02b334dd06c8bcd",
+"id": "af12ecc47ea085a4",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9801,8 +9273,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-26_2026-12-13",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-26_2026-12-09",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9814,7 +9286,7 @@
 "error": null
 },
 {
-"id": "a187fb6f0b0d61fc",
+"id": "bad7e2a1871b3de3",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9823,8 +9295,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-26_2026-12-13",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-26_2026-12-09",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9836,7 +9308,7 @@
 "error": null
 },
 {
-"id": "c15187b5c5b46e64",
+"id": "90e3ab7ce5129cbe",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9845,8 +9317,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-26_2026-12-13",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-26_2026-12-09",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9858,7 +9330,7 @@
 "error": null
 },
 {
-"id": "ca00fa7b899be6c8",
+"id": "7b03c500722d4737",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9867,8 +9339,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-26_2026-12-13",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-26_2026-12-09",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9880,7 +9352,7 @@
 "error": null
 },
 {
-"id": "5136da727013741c",
+"id": "b24b0fe6f98a1288",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9889,8 +9361,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-26",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-26_2026-12-13",
+"ret_date": "2026-12-08",
+"pair_key": "2026-11-26_2026-12-09",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9902,7 +9374,139 @@
 "error": null
 },
 {
-"id": "45a7b1ee8e41cf3b",
+"id": "8c6c8f1dcde2e3e8",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "PRG",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-26_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "5138d3c42f8bdaae",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "PRG",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-26_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "2b9356c17152afe4",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BUD",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-26_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "55e0af52d169ea35",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BUD",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-26_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "c92465080a374bd6",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BTS",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-26_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "8aa2bb85c10c0dae",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BTS",
+"out_date": "2026-11-26",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-26_2026-12-12",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "2411359d92b195d8",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9911,8 +9515,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-27_2026-12-10",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-27_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9924,7 +9528,7 @@
 "error": null
 },
 {
-"id": "7572ac0d14f13593",
+"id": "4087d84a1a48ac10",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9933,8 +9537,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-27_2026-12-10",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-27_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9946,7 +9550,7 @@
 "error": null
 },
 {
-"id": "7fa3f192539e1b5c",
+"id": "34df045af1a174fe",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9955,8 +9559,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-27_2026-12-10",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-27_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9968,7 +9572,7 @@
 "error": null
 },
 {
-"id": "bf704405893d3708",
+"id": "07a104b25de4ce96",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9977,8 +9581,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-27_2026-12-10",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-27_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -9990,7 +9594,7 @@
 "error": null
 },
 {
-"id": "dbaa87234f785c70",
+"id": "cf7739ac7410322d",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -9999,8 +9603,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-27_2026-12-10",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-27_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10012,7 +9616,7 @@
 "error": null
 },
 {
-"id": "f26522f7905e0d11",
+"id": "c9624f58ba63adfb",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10021,8 +9625,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-09",
-"pair_key": "2026-11-27_2026-12-10",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-27_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10034,7 +9638,7 @@
 "error": null
 },
 {
-"id": "540d50ef09903251",
+"id": "6d3e2d4fb1fec57d",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10043,8 +9647,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-27_2026-12-13",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-27_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10056,7 +9660,7 @@
 "error": null
 },
 {
-"id": "50d7f024c11cfbe3",
+"id": "51c2af14d75a347e",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10065,8 +9669,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-27_2026-12-13",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-27_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10078,7 +9682,7 @@
 "error": null
 },
 {
-"id": "7d15ce8610993668",
+"id": "46fd30b5aa690b2a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10087,8 +9691,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-27_2026-12-13",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-27_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10100,7 +9704,7 @@
 "error": null
 },
 {
-"id": "44c79fca9b1367c5",
+"id": "79ebccb573715264",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10109,8 +9713,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-27_2026-12-13",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-27_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10122,7 +9726,7 @@
 "error": null
 },
 {
-"id": "1b9a5db63561ebdf",
+"id": "27c72d089b41e46b",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10131,8 +9735,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-27_2026-12-13",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-27_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10144,7 +9748,7 @@
 "error": null
 },
 {
-"id": "6c9228a26c083063",
+"id": "14229e744692edd6",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10153,8 +9757,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-27",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-27_2026-12-13",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-27_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10166,7 +9770,7 @@
 "error": null
 },
 {
-"id": "df7a2b10f315ad64",
+"id": "383d9ba90b7d6267",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10175,8 +9779,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-28_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-28_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10188,7 +9792,7 @@
 "error": null
 },
 {
-"id": "7065120d652429da",
+"id": "584800781c6ec0cc",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10197,8 +9801,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-28_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-28_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10210,7 +9814,7 @@
 "error": null
 },
 {
-"id": "a9f5782bae711cda",
+"id": "5588ea812a19a1a4",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10219,8 +9823,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-28_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-28_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10232,7 +9836,7 @@
 "error": null
 },
 {
-"id": "df4ac08870e060dc",
+"id": "4ab3a44e9d25b638",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10241,8 +9845,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-28_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-28_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10254,7 +9858,7 @@
 "error": null
 },
 {
-"id": "44e49d334ec23ca9",
+"id": "cfaf7343c122e448",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10263,8 +9867,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-28_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-28_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10276,7 +9880,7 @@
 "error": null
 },
 {
-"id": "e3bf879e051b5c49",
+"id": "42479618ef008c3a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10285,8 +9889,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-28_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-28_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10298,7 +9902,7 @@
 "error": null
 },
 {
-"id": "1f7333b2383e2ac6",
+"id": "66119d05397ee9fc",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10307,8 +9911,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-28_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-28_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10320,7 +9924,7 @@
 "error": null
 },
 {
-"id": "7b16d9439222483a",
+"id": "11ee2431f42731f6",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10329,8 +9933,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-28_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-28_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10342,7 +9946,7 @@
 "error": null
 },
 {
-"id": "36213f617a038b28",
+"id": "fab7561c0c52666c",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10351,8 +9955,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-28_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-28_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10364,7 +9968,7 @@
 "error": null
 },
 {
-"id": "35f58a815f01c966",
+"id": "eb7150ea6e89650e",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10373,8 +9977,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-28_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-28_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10386,7 +9990,7 @@
 "error": null
 },
 {
-"id": "831b3a92266f914f",
+"id": "ba3cd646a4457a91",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10395,8 +9999,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-28_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-28_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10408,7 +10012,7 @@
 "error": null
 },
 {
-"id": "5159940fb178f725",
+"id": "da71f8ed17bdd8ed",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10417,8 +10021,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-28",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-28_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-28_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10430,7 +10034,7 @@
 "error": null
 },
 {
-"id": "5954a693b4cdc6e7",
+"id": "591b40018ac3b1c9",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10439,8 +10043,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-29_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-29_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10452,7 +10056,7 @@
 "error": null
 },
 {
-"id": "2fbbe515eccbaabf",
+"id": "d79ac46dd0b6c7f0",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10461,8 +10065,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-29_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-29_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10474,7 +10078,7 @@
 "error": null
 },
 {
-"id": "bd9d2e756de27776",
+"id": "53a0cb57440a177a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10483,8 +10087,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-29_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-29_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10496,7 +10100,7 @@
 "error": null
 },
 {
-"id": "42aa4b8ab5f0fb6c",
+"id": "916f507609a89994",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10505,8 +10109,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-29_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-29_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10518,7 +10122,7 @@
 "error": null
 },
 {
-"id": "ce0b5ac432a3e709",
+"id": "7f7c0ecdf94c52dc",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10527,8 +10131,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-29_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-29_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10540,7 +10144,7 @@
 "error": null
 },
 {
-"id": "24ed4c5985eccd52",
+"id": "153664a241553fae",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10549,8 +10153,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-12",
-"pair_key": "2026-11-29_2026-12-13",
+"ret_date": "2026-12-11",
+"pair_key": "2026-11-29_2026-12-12",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10562,7 +10166,7 @@
 "error": null
 },
 {
-"id": "58ba80d48e5fbbfe",
+"id": "31658a05cddc63b7",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10571,8 +10175,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-29_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-29_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10584,7 +10188,7 @@
 "error": null
 },
 {
-"id": "bdf8d23819f9d16e",
+"id": "0b19acc67fe9015a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10593,8 +10197,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-29_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-29_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10606,7 +10210,7 @@
 "error": null
 },
 {
-"id": "35253399e388dc19",
+"id": "f54a84d7f7f32056",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10615,8 +10219,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-29_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-29_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10628,7 +10232,7 @@
 "error": null
 },
 {
-"id": "609f768b48ca751e",
+"id": "d579cae63ae3535c",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10637,8 +10241,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-29_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-29_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10650,7 +10254,7 @@
 "error": null
 },
 {
-"id": "5c46eeadf1dd1303",
+"id": "cfd99f9a7efd2c19",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10659,8 +10263,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-29_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-29_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10672,7 +10276,7 @@
 "error": null
 },
 {
-"id": "21b561b724532081",
+"id": "099102eb489ab1e1",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10681,8 +10285,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-29",
-"ret_date": "2026-12-15",
-"pair_key": "2026-11-29_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-11-29_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10694,7 +10298,7 @@
 "error": null
 },
 {
-"id": "63ed7b4346f4b0a2",
+"id": "9b1854b879625a0f",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10703,8 +10307,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-11-30",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-30_2026-12-14",
+"ret_date": "2026-12-12",
+"pair_key": "2026-11-30_2026-12-13",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10716,7 +10320,7 @@
 "error": null
 },
 {
-"id": "31f8361d339595db",
+"id": "0abd69a6c163aa48",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10725,8 +10329,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-11-30",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-30_2026-12-14",
+"ret_date": "2026-12-12",
+"pair_key": "2026-11-30_2026-12-13",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10738,7 +10342,7 @@
 "error": null
 },
 {
-"id": "b88026a8b2a02c18",
+"id": "8b10c83a0d58a06d",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10747,8 +10351,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-11-30",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-30_2026-12-14",
+"ret_date": "2026-12-12",
+"pair_key": "2026-11-30_2026-12-13",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10760,7 +10364,7 @@
 "error": null
 },
 {
-"id": "9c4ff5d278e80e01",
+"id": "79945ee68ab71c2d",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10769,8 +10373,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-11-30",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-30_2026-12-14",
+"ret_date": "2026-12-12",
+"pair_key": "2026-11-30_2026-12-13",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10782,7 +10386,7 @@
 "error": null
 },
 {
-"id": "7907a656924ce4a7",
+"id": "f5db1a95364e1390",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10791,8 +10395,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-11-30",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-30_2026-12-14",
+"ret_date": "2026-12-12",
+"pair_key": "2026-11-30_2026-12-13",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10804,7 +10408,7 @@
 "error": null
 },
 {
-"id": "6ca8a5f82d2f3067",
+"id": "c8485f10e5d340a8",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10813,8 +10417,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-11-30",
-"ret_date": "2026-12-13",
-"pair_key": "2026-11-30_2026-12-14",
+"ret_date": "2026-12-12",
+"pair_key": "2026-11-30_2026-12-13",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10826,7 +10430,139 @@
 "error": null
 },
 {
-"id": "4f37507f095b17fd",
+"id": "7ef266c0402ddf57",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "PRG",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-30_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "a9bbddbb3f7426b8",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "PRG",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-30_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "d3c65f8c64fbdb59",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BUD",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-30_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "3a3b830c9ec7b9ff",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BUD",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-30_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "65bd961c222e315a",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BTS",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-30_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "1d80001e0914ac95",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BTS",
+"out_date": "2026-11-30",
+"ret_date": "2026-12-15",
+"pair_key": "2026-11-30_2026-12-16",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "29aab202a045a8e9",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10835,8 +10571,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-01_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-01_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10848,7 +10584,7 @@
 "error": null
 },
 {
-"id": "1dcd62ef12af4d8d",
+"id": "e89bd4c1656db465",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10857,8 +10593,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-01_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-01_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10870,7 +10606,7 @@
 "error": null
 },
 {
-"id": "32a187263d7ff22c",
+"id": "144713158479854c",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10879,8 +10615,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-01_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-01_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10892,7 +10628,7 @@
 "error": null
 },
 {
-"id": "5a42a52616354189",
+"id": "44489d4cd3c0eb5c",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10901,8 +10637,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-01_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-01_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10914,7 +10650,7 @@
 "error": null
 },
 {
-"id": "bc9bbbdb16591611",
+"id": "ac3d80af9e429a61",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10923,8 +10659,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-01_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-01_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10936,7 +10672,7 @@
 "error": null
 },
 {
-"id": "38a8cd63d5fc0efa",
+"id": "cb3771fd495789df",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10945,8 +10681,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-01_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-01_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10958,7 +10694,7 @@
 "error": null
 },
 {
-"id": "3f98ab0a72d2875b",
+"id": "402c5d3e42df1565",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10967,8 +10703,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-01_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-01_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -10980,7 +10716,7 @@
 "error": null
 },
 {
-"id": "14cfa9128397e6c9",
+"id": "01eba43828d03b7f",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -10989,8 +10725,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-01_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-01_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11002,7 +10738,7 @@
 "error": null
 },
 {
-"id": "72f403d4df5de9c8",
+"id": "d4c09c2717929829",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11011,8 +10747,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-01_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-01_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11024,7 +10760,7 @@
 "error": null
 },
 {
-"id": "a7212846f561ab1d",
+"id": "301f517d69dca546",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11033,8 +10769,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-01_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-01_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11046,7 +10782,7 @@
 "error": null
 },
 {
-"id": "789f7d2e8c791592",
+"id": "3eae53253074cb5a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11055,8 +10791,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-01_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-01_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11068,7 +10804,7 @@
 "error": null
 },
 {
-"id": "08f6b51cb4ea8dfd",
+"id": "3cd4df4da283c812",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11077,8 +10813,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-01",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-01_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-01_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11090,7 +10826,7 @@
 "error": null
 },
 {
-"id": "2c1a90dc6ea6bf7e",
+"id": "971bf4ce4b4327cb",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11099,8 +10835,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-02_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-02_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11112,7 +10848,7 @@
 "error": null
 },
 {
-"id": "ab6ee9a015f54443",
+"id": "611aff8749f9fb77",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11121,8 +10857,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-02_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-02_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11134,7 +10870,7 @@
 "error": null
 },
 {
-"id": "99dfc7a83383a631",
+"id": "9d0ac09a4017f555",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11143,8 +10879,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-02_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-02_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11156,7 +10892,7 @@
 "error": null
 },
 {
-"id": "889023a4f2d2b9d3",
+"id": "54a5210ddb2e427a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11165,8 +10901,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-02_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-02_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11178,7 +10914,7 @@
 "error": null
 },
 {
-"id": "57b8c99fed0c48c5",
+"id": "d6546befff5f38fc",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11187,8 +10923,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-02_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-02_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11200,7 +10936,7 @@
 "error": null
 },
 {
-"id": "f23a5d57251b2d70",
+"id": "8036bf3a3a29b8e2",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11209,8 +10945,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-15",
-"pair_key": "2026-12-02_2026-12-16",
+"ret_date": "2026-12-14",
+"pair_key": "2026-12-02_2026-12-15",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11222,7 +10958,7 @@
 "error": null
 },
 {
-"id": "8a1a63d021ed51c0",
+"id": "6178db581ad96d59",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11231,8 +10967,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-02_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-02_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11244,7 +10980,7 @@
 "error": null
 },
 {
-"id": "e9588db2613ba63f",
+"id": "d018c4554748439f",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11253,8 +10989,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-02_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-02_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11266,7 +11002,7 @@
 "error": null
 },
 {
-"id": "52d7bb1b4a704c39",
+"id": "7d4f3275f5ff8d82",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11275,8 +11011,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-02_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-02_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11288,7 +11024,7 @@
 "error": null
 },
 {
-"id": "b406b0cf20f9365e",
+"id": "634ee693500681e2",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11297,8 +11033,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-02_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-02_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11310,7 +11046,7 @@
 "error": null
 },
 {
-"id": "dd727816556be292",
+"id": "0774c1f781293b77",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11319,8 +11055,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-02_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-02_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11332,7 +11068,7 @@
 "error": null
 },
 {
-"id": "94c2aab885879fb1",
+"id": "fdc2b9ae93c23d2c",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11341,8 +11077,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-02",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-02_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-02_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11354,7 +11090,7 @@
 "error": null
 },
 {
-"id": "b64109a44bd0e69e",
+"id": "cf927cbe8ef1872a",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11363,8 +11099,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-03",
-"ret_date": "2026-12-16",
-"pair_key": "2026-12-03_2026-12-17",
+"ret_date": "2026-12-15",
+"pair_key": "2026-12-03_2026-12-16",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11376,7 +11112,7 @@
 "error": null
 },
 {
-"id": "6f3f12f10bdb831d",
+"id": "d7b629e136f251db",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11385,8 +11121,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-03",
-"ret_date": "2026-12-16",
-"pair_key": "2026-12-03_2026-12-17",
+"ret_date": "2026-12-15",
+"pair_key": "2026-12-03_2026-12-16",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11398,7 +11134,7 @@
 "error": null
 },
 {
-"id": "c02118e4948fabec",
+"id": "f80b6636423df9b0",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11407,8 +11143,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-03",
-"ret_date": "2026-12-16",
-"pair_key": "2026-12-03_2026-12-17",
+"ret_date": "2026-12-15",
+"pair_key": "2026-12-03_2026-12-16",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11420,7 +11156,7 @@
 "error": null
 },
 {
-"id": "ba4fd20c4d5eaad9",
+"id": "c992e96f686768a2",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11429,8 +11165,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-03",
-"ret_date": "2026-12-16",
-"pair_key": "2026-12-03_2026-12-17",
+"ret_date": "2026-12-15",
+"pair_key": "2026-12-03_2026-12-16",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11442,7 +11178,7 @@
 "error": null
 },
 {
-"id": "70b7ee4654eb4aa7",
+"id": "aa8ee6100beae421",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11451,8 +11187,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-03",
-"ret_date": "2026-12-16",
-"pair_key": "2026-12-03_2026-12-17",
+"ret_date": "2026-12-15",
+"pair_key": "2026-12-03_2026-12-16",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11464,7 +11200,7 @@
 "error": null
 },
 {
-"id": "9d60929cc9e659c1",
+"id": "884441f431b6d748",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11473,8 +11209,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-03",
-"ret_date": "2026-12-16",
-"pair_key": "2026-12-03_2026-12-17",
+"ret_date": "2026-12-15",
+"pair_key": "2026-12-03_2026-12-16",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11486,7 +11222,139 @@
 "error": null
 },
 {
-"id": "ef402f26fce72374",
+"id": "828f380e861a9c68",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "PRG",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-03_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "56f02ce230457683",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "PRG",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-03_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "5603db2789c08906",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BUD",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-03_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "10cb4a0eea25f53e",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BUD",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-03_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "deb8176a5a00be6b",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BTS",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-03_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "ce79e9bd88810772",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BTS",
+"out_date": "2026-12-03",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-03_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "30c15fc55f1a9b1e",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11495,8 +11363,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-04",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-04_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-04_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11508,7 +11376,7 @@
 "error": null
 },
 {
-"id": "55d0c0f93c452903",
+"id": "cc8353fe2cf4d595",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11517,8 +11385,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-04",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-04_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-04_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11530,7 +11398,7 @@
 "error": null
 },
 {
-"id": "11079d7080b83bd1",
+"id": "404b4942e96df49d",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11539,8 +11407,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-04",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-04_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-04_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11552,7 +11420,7 @@
 "error": null
 },
 {
-"id": "c52d50e211720909",
+"id": "6040200e90d825c6",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11561,8 +11429,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-04",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-04_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-04_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11574,7 +11442,7 @@
 "error": null
 },
 {
-"id": "fceb01edd9ae0767",
+"id": "e917fcd383d34ecc",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11583,8 +11451,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-04",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-04_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-04_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11596,7 +11464,7 @@
 "error": null
 },
 {
-"id": "0a34822aac66732b",
+"id": "0198b75d4671c0cb",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11605,8 +11473,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-04",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-04_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-04_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11618,7 +11486,7 @@
 "error": null
 },
 {
-"id": "628c41bb610eb8fd",
+"id": "c3dad87a64c02bee",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11627,8 +11495,8 @@
 "ret_origin": "SAN",
 "ret_dest": "PRG",
 "out_date": "2026-12-05",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-05_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-05_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11640,7 +11508,7 @@
 "error": null
 },
 {
-"id": "78c013d2511f69c9",
+"id": "8e8757bf2eca5020",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11649,8 +11517,8 @@
 "ret_origin": "LAX",
 "ret_dest": "PRG",
 "out_date": "2026-12-05",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-05_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-05_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11662,7 +11530,7 @@
 "error": null
 },
 {
-"id": "09ba5884662ae666",
+"id": "0148eeca9c790d7c",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11671,8 +11539,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BUD",
 "out_date": "2026-12-05",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-05_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-05_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11684,7 +11552,7 @@
 "error": null
 },
 {
-"id": "f51b45d19331f156",
+"id": "d5e371bbf437fc81",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11693,8 +11561,8 @@
 "ret_origin": "LAX",
 "ret_dest": "BUD",
 "out_date": "2026-12-05",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-05_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-05_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11706,7 +11574,7 @@
 "error": null
 },
 {
-"id": "120ab7a53a38811d",
+"id": "d85c436c0fdc4275",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11715,8 +11583,8 @@
 "ret_origin": "SAN",
 "ret_dest": "BTS",
 "out_date": "2026-12-05",
-"ret_date": "2026-12-18",
-"pair_key": "2026-12-05_2026-12-19",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-05_2026-12-18",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -11728,7 +11596,7 @@
 "error": null
 },
 {
-"id": "81bebe4b78c8e4cb",
+"id": "3bae3a94f7b46089",
 "stage": "A",
 "group": "tier2",
 "kind": "roundtrip",
@@ -11737,8 +11605,140 @@
 "ret_origin": "LAX",
 "ret_dest": "BTS",
 "out_date": "2026-12-05",
+"ret_date": "2026-12-17",
+"pair_key": "2026-12-05_2026-12-18",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "a78eff3bf060eea2",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "PRG",
+"out_date": "2026-12-06",
 "ret_date": "2026-12-18",
-"pair_key": "2026-12-05_2026-12-19",
+"pair_key": "2026-12-06_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "a571ab36ce1dfaff",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "PRG",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "PRG",
+"out_date": "2026-12-06",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-06_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "32b93fb3f5788832",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BUD",
+"out_date": "2026-12-06",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-06_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "69929ce5dadc5502",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BUD",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BUD",
+"out_date": "2026-12-06",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-06_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "55c38e32ca75505e",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "SAN",
+"ret_origin": "SAN",
+"ret_dest": "BTS",
+"out_date": "2026-12-06",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-06_2026-12-19",
+"opts": {
+"checked_bags": 1,
+"hide_separate_and_self_transfer": true,
+"exclude_basic_economy": false
+},
+"status": "done",
+"source_used": "fast_flights",
+"n_offers": 0,
+"error": null
+},
+{
+"id": "c64947c698b69a50",
+"stage": "A",
+"group": "tier2",
+"kind": "roundtrip",
+"origin": "BTS",
+"dest": "LAX",
+"ret_origin": "LAX",
+"ret_dest": "BTS",
+"out_date": "2026-12-06",
+"ret_date": "2026-12-18",
+"pair_key": "2026-12-06_2026-12-19",
 "opts": {
 "checked_bags": 1,
 "hide_separate_and_self_transfer": true,
@@ -12938,14 +12938,14 @@
 "error": null
 },
 {
-"id": "e0fc7324126fb560",
+"id": "d079c2d29bad1124",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-25",
 "ret_date": "2026-12-13",
 "pair_key": "2026-11-25_2026-12-14",
@@ -12960,14 +12960,14 @@
 "error": null
 },
 {
-"id": "328e1c5254538edb",
+"id": "d7ad1c0fc37e41b0",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-25",
 "ret_date": "2026-12-13",
 "pair_key": "2026-11-25_2026-12-14",
@@ -12982,14 +12982,14 @@
 "error": null
 },
 {
-"id": "9f86e90773d151b3",
+"id": "3bc6c1f08bd5466f",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-25",
 "ret_date": "2026-12-13",
 "pair_key": "2026-11-25_2026-12-14",
@@ -13004,14 +13004,14 @@
 "error": null
 },
 {
-"id": "5b1ba866908b6438",
+"id": "e494e1779ff56d89",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-25",
 "ret_date": "2026-12-13",
 "pair_key": "2026-11-25_2026-12-14",
@@ -13026,14 +13026,14 @@
 "error": null
 },
 {
-"id": "ed005224b8668bfb",
+"id": "be5f3a4dbd9f1bda",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-26",
 "ret_date": "2026-12-14",
 "pair_key": "2026-11-26_2026-12-15",
@@ -13048,14 +13048,14 @@
 "error": null
 },
 {
-"id": "8a9a586ccca228aa",
+"id": "61e0fd4ad7f87d18",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-26",
 "ret_date": "2026-12-14",
 "pair_key": "2026-11-26_2026-12-15",
@@ -13070,14 +13070,14 @@
 "error": null
 },
 {
-"id": "e4d37c30093bd0cb",
+"id": "a30ff7a278ac71f7",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-26",
 "ret_date": "2026-12-14",
 "pair_key": "2026-11-26_2026-12-15",
@@ -13092,14 +13092,14 @@
 "error": null
 },
 {
-"id": "9af7cb5d10fa183c",
+"id": "c51534d4345391b4",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-26",
 "ret_date": "2026-12-14",
 "pair_key": "2026-11-26_2026-12-15",
@@ -13114,14 +13114,14 @@
 "error": null
 },
 {
-"id": "fa5628c99a2fe4ab",
+"id": "0650e190b43e7540",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-27",
 "ret_date": "2026-12-15",
 "pair_key": "2026-11-27_2026-12-16",
@@ -13136,14 +13136,14 @@
 "error": null
 },
 {
-"id": "d47d5b986185dfd4",
+"id": "9fd0125b04142b85",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-27",
 "ret_date": "2026-12-15",
 "pair_key": "2026-11-27_2026-12-16",
@@ -13158,14 +13158,14 @@
 "error": null
 },
 {
-"id": "3cc4bac5cd788066",
+"id": "43e14abf115f04e4",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-27",
 "ret_date": "2026-12-15",
 "pair_key": "2026-11-27_2026-12-16",
@@ -13180,14 +13180,14 @@
 "error": null
 },
 {
-"id": "1b6eda5fb136146f",
+"id": "9ff5aff39efcc1c3",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-27",
 "ret_date": "2026-12-15",
 "pair_key": "2026-11-27_2026-12-16",
@@ -13202,14 +13202,14 @@
 "error": null
 },
 {
-"id": "6bee12d09bb6fb78",
+"id": "77da4d4fa7a1b0e4",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-28",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-28_2026-12-17",
@@ -13224,14 +13224,14 @@
 "error": null
 },
 {
-"id": "c2653888268e059d",
+"id": "0f0b3ad40ca44660",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-28",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-28_2026-12-17",
@@ -13246,14 +13246,14 @@
 "error": null
 },
 {
-"id": "a0b16d215e519853",
+"id": "87b33a6785232a77",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-28",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-28_2026-12-17",
@@ -13268,14 +13268,14 @@
 "error": null
 },
 {
-"id": "ae328f9340028d4b",
+"id": "c9ebd8280881226a",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-28",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-28_2026-12-17",
@@ -13290,14 +13290,14 @@
 "error": null
 },
 {
-"id": "5ee9bf0cd6e3b477",
+"id": "2950a53c5f9e7ba5",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-29",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-29_2026-12-17",
@@ -13312,14 +13312,14 @@
 "error": null
 },
 {
-"id": "c7e4298324a5461e",
+"id": "a39a94fd735fd7b4",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-29",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-29_2026-12-17",
@@ -13334,14 +13334,14 @@
 "error": null
 },
 {
-"id": "51fef0135c482e11",
+"id": "ac0f41b964554bb1",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-29",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-29_2026-12-17",
@@ -13356,14 +13356,14 @@
 "error": null
 },
 {
-"id": "cdb44767920ccf06",
+"id": "1f1b59833df58aef",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-29",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-29_2026-12-17",
@@ -13378,14 +13378,14 @@
 "error": null
 },
 {
-"id": "3635120a2c1dd01e",
+"id": "4fb3a4b3e2ce987f",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-30_2026-12-17",
@@ -13400,14 +13400,14 @@
 "error": null
 },
 {
-"id": "841ff81f94c91dd8",
+"id": "025b8ad81b935629",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-30_2026-12-17",
@@ -13422,14 +13422,14 @@
 "error": null
 },
 {
-"id": "53e237c915eb9992",
+"id": "2880fd02fd22cf97",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-30_2026-12-17",
@@ -13444,14 +13444,14 @@
 "error": null
 },
 {
-"id": "c1f3c4adc44965ed",
+"id": "a8a8dd32302a4712",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-11-30",
 "ret_date": "2026-12-16",
 "pair_key": "2026-11-30_2026-12-17",
@@ -13466,14 +13466,14 @@
 "error": null
 },
 {
-"id": "84aabdd5700e20ac",
+"id": "35706b70efe2d639",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-01",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-01_2026-12-20",
@@ -13488,14 +13488,14 @@
 "error": null
 },
 {
-"id": "8d558e2ed742ead6",
+"id": "ea28f1820f637f88",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-01",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-01_2026-12-20",
@@ -13510,14 +13510,14 @@
 "error": null
 },
 {
-"id": "41f93846fae74ec9",
+"id": "91cd8f640c8e1694",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-01",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-01_2026-12-20",
@@ -13532,14 +13532,14 @@
 "error": null
 },
 {
-"id": "301ffdaaa1c2e7d1",
+"id": "25796e4de088de05",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-01",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-01_2026-12-20",
@@ -13554,14 +13554,14 @@
 "error": null
 },
 {
-"id": "0704d1b4efc7a0e1",
+"id": "410544838f099742",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-02_2026-12-20",
@@ -13576,14 +13576,14 @@
 "error": null
 },
 {
-"id": "97028ac81945bd43",
+"id": "5f4a0a2d6d4f5c19",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-02_2026-12-20",
@@ -13598,14 +13598,14 @@
 "error": null
 },
 {
-"id": "b11a97652d5ab8de",
+"id": "67c120f564ae53ef",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-02_2026-12-20",
@@ -13620,14 +13620,14 @@
 "error": null
 },
 {
-"id": "83bed196cbdb3cd1",
+"id": "1fb2a829d33e7796",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-02",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-02_2026-12-20",
@@ -13642,14 +13642,14 @@
 "error": null
 },
 {
-"id": "3cae676a28847f2b",
+"id": "090ab6ad1b38637e",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-03",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-03_2026-12-20",
@@ -13664,14 +13664,14 @@
 "error": null
 },
 {
-"id": "f33a69e51a31d2da",
+"id": "7618f30fcb8afe1f",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-03",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-03_2026-12-20",
@@ -13686,14 +13686,14 @@
 "error": null
 },
 {
-"id": "38069223a3b86039",
+"id": "6592b4b4c3362e68",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-03",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-03_2026-12-20",
@@ -13708,14 +13708,14 @@
 "error": null
 },
 {
-"id": "491f83743b6c2efb",
+"id": "d154323eff9f22cc",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-03",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-03_2026-12-20",
@@ -13730,14 +13730,14 @@
 "error": null
 },
 {
-"id": "4bdf7e17f113b506",
+"id": "4234fe9452add9a8",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-04_2026-12-20",
@@ -13752,14 +13752,14 @@
 "error": null
 },
 {
-"id": "2d68c9f728cfe0b1",
+"id": "b36b186c9ac414f1",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-04_2026-12-20",
@@ -13774,14 +13774,14 @@
 "error": null
 },
 {
-"id": "23c2371ff1c59940",
+"id": "03ab333fca8e54aa",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-04_2026-12-20",
@@ -13796,14 +13796,14 @@
 "error": null
 },
 {
-"id": "4d2e96bbfab8a402",
+"id": "af50d9e6aa66835f",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-04",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-04_2026-12-20",
@@ -13818,14 +13818,14 @@
 "error": null
 },
 {
-"id": "16898914e797456b",
+"id": "9cd0e52bd9654456",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-05",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-05_2026-12-20",
@@ -13840,14 +13840,14 @@
 "error": null
 },
 {
-"id": "b0f5efeebde80183",
+"id": "c9b8834f07c46f7b",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-05",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-05_2026-12-20",
@@ -13862,14 +13862,14 @@
 "error": null
 },
 {
-"id": "287bcaf0e94e9a52",
+"id": "553618fca344be02",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-05",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-05_2026-12-20",
@@ -13884,14 +13884,14 @@
 "error": null
 },
 {
-"id": "297154745f9c7df6",
+"id": "a3e2090e6f33f9be",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-05",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-05_2026-12-20",
@@ -13906,14 +13906,14 @@
 "error": null
 },
 {
-"id": "7e11f1174b4ce181",
+"id": "d2f66e8709c8f50e",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-06",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-06_2026-12-20",
@@ -13928,14 +13928,14 @@
 "error": null
 },
 {
-"id": "2e2a70629a327cd1",
+"id": "b446b908089d6e44",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-06",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-06_2026-12-20",
@@ -13950,14 +13950,14 @@
 "error": null
 },
 {
-"id": "c8c677e2ae8e2ba2",
+"id": "745712f967d13eab",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-06",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-06_2026-12-20",
@@ -13972,14 +13972,14 @@
 "error": null
 },
 {
-"id": "24c4391c887cb917",
+"id": "3bcb176733a3c3a9",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-07",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-07_2026-12-20",
@@ -13994,14 +13994,14 @@
 "error": null
 },
 {
-"id": "5bae1096eda2b3f3",
+"id": "0163cff0270d0f2f",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "KTW",
+"origin": "OSR",
 "dest": "LAX",
 "ret_origin": "LAX",
-"ret_dest": "KTW",
+"ret_dest": "OSR",
 "out_date": "2026-12-07",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-07_2026-12-20",
@@ -14016,14 +14016,14 @@
 "error": null
 },
 {
-"id": "8073c3dce5bb500d",
+"id": "0a7839128220c545",
 "stage": "A",
 "group": "tier3",
 "kind": "roundtrip",
-"origin": "LNZ",
+"origin": "WRO",
 "dest": "SAN",
 "ret_origin": "SAN",
-"ret_dest": "LNZ",
+"ret_dest": "WRO",
 "out_date": "2026-12-07",
 "ret_date": "2026-12-19",
 "pair_key": "2026-12-07_2026-12-20",
